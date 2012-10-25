@@ -1,8 +1,10 @@
 Some pre-requisites are required to build OpenJDK on OSX.
 
-* XCode 4.5.x on Mountain Lion or XCode 4.4 on Lion
+## XCode
 
-Be sure to have command lines extensions loaded and xcode activated via 
+Install XCode 4.5.x on Mountain Lion or XCode 4.4 on Lion with **Command Line Tools** installed 
+
+xcode should be activated via 
 
     sudo xcode-select -switch /Applications/Xcode.app/Contents/Developer
 
