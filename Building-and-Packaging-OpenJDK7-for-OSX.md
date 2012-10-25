@@ -139,7 +139,9 @@ To test newly installed OpenJDK, set **JAVA_HOME**
 
 # Potential issues
 
-**FreeType 2.3+** is required by libfontmanager.dylib and is referenced by one found during build. 
+## FreeType
+
+**FreeType 2.3+** is required by libfontmanager.dylib and referenced by dylib found during build. 
 
     mbp-rico:obuildfactory henri$ otool -L /Library/Java/JavaVirtualMachines/1.7.0u.jdk/Contents/Home/jre/lib/libfontmanager.dylib 
     /Library/Java/JavaVirtualMachines/1.7.0u.jdk/Contents/Home/jre/lib/libfontmanager.dylib:
@@ -151,5 +153,6 @@ To test newly installed OpenJDK, set **JAVA_HOME**
     @rpath/libjava.dylib (compatibility version 1.0.0, current version 1.0.0)
     @rpath/libjvm.dylib (compatibility version 1.0.0, current version 1.0.0)
 
-So if your destination machine didn't have X11 installed (here from XQuartz), fontmanager won't works.
-Until OpenJDK dev team update build process to embed FreeType, you'll have to ensure X11 or XQuartz is installed on destination systems 
+If your destination machine didn't have X11 installed and matching X11 used at build time, fontmanager won't works.
+
+Until OpenJDK dev team update build process to embed FreeType, be sure same X11 will be installed on destination machines.
