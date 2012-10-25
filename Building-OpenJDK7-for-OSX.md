@@ -1,0 +1,57 @@
+# Prepare environment
+`
+mkdir openjdkathome
+cd openjdkathome
+git clone https://github.com/hgomez/obuildfactory.git
+`
+
+# Building OpenJDK
+`
+cd openjdkathome
+XBUILD=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
+`
+
+You'll find JDK/JRE tarballs under OBF_DROP_DIR/openjdk7
+
+`
+ls -l OBF_DROP_DIR/openjdk7
+total 367752
+-rw-r--r--  1 henri  staff  30740364 25 oct 21:45 j2re-bundle-x86_64-u10-b09-20121025.tar.bz2
+-rw-r--r--  1 henri  staff  30734607 25 oct 21:44 j2re-image-x86_64-u10-b09-20121025.tar.bz2
+-rw-r--r--  1 henri  staff  63399134 25 oct 21:45 j2sdk-bundle-x86_64-u10-b09-20121025.tar.bz2
+-rw-r--r--  1 henri  staff  63407811 25 oct 21:44 j2sdk-image-x86_64-u10-b09-20121025.tar.bz2
+`
+
+Images tarballs could be used like any others Unix Java, ie :
+
+`
+mbp-rico:openjdkathome henri$ tar xvfj OBF_DROP_DIR/openjdk7/j2sdk-image-x86_64-u10-b09-20121025.tar.bz2
+x j2sdk-image/
+x j2sdk-image/ASSEMBLY_EXCEPTION
+x j2sdk-image/bin/
+x j2sdk-image/demo/
+x j2sdk-image/include/
+x j2sdk-image/jre/
+x j2sdk-image/lib/
+x j2sdk-image/LICENSE
+x j2sdk-image/man/
+...
+x j2sdk-image/bin/tnameserv
+x j2sdk-image/bin/unpack200
+x j2sdk-image/bin/wsgen
+x j2sdk-image/bin/wsimport
+x j2sdk-image/bin/xjc
+
+mbp-rico:openjdkathome henri$ ./j2sdk-image/bin/java -version
+openjdk version "1.7.0-u10-b09"
+OpenJDK Runtime Environment (build 1.7.0-u10-b09-20121025)
+OpenJDK 64-Bit Server VM (build 23.6-b03, mixed mode)
+`
+
+
+# Building & Packaging OpenJDK
+`
+cd openjdkathome
+XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
+`
+
