@@ -8,7 +8,7 @@ OSX build and packages scripts for OpenJDK7 on OSX will be under obuildfactory/o
 
 # Building OpenJDK
 
-Building is activated by XPACKAGE env var set to true
+Building is activated by **XBUILD** env var set to true
 
     cd openjdkathome
     XBUILD=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
@@ -34,7 +34,7 @@ After some minutes you should see this logs :
     OpenJDK Runtime Environment (build 1.7.0-u10-b09-20121025)
     OpenJDK 64-Bit Server VM (build 23.6-b03, mixed mode)
 
-You'll find JDK/JRE tarballs under OBF_DROP_DIR/openjdk7
+You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk7**
 
     ls -l OBF_DROP_DIR/openjdk7
     total 367752
@@ -78,7 +78,7 @@ Bundle tarballs are designed for OSX integration and should be installed under *
 
 # Packaging OpenJDK
 
-Packaging is activated by XPACKAGE env var set to true
+Packaging is activated by **XPACKAGE** env var set to true
 
     cd openjdkathome
     XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
