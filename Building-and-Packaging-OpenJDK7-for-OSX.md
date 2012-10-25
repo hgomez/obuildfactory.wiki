@@ -1,4 +1,3 @@
-
 # Prepare environment
 
     mkdir openjdkathome
