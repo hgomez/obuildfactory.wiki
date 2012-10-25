@@ -1,4 +1,12 @@
-OSX build and packages scripts for OpenJDK7 on OSX will be under obuildfactory/openjdk7/macosx directory
+Some pre-requisites are required to build OpenJDK on OSX.
+
+* XCode 4.5.x on Mountain Lion or XCode 4.4 on Lion
+
+Be sure to have command lines extensions loaded and xcode activated via 
+
+    sudo xcode-select -switch /Applications/Xcode.app/Contents/Developer
+
+* git and mercurial (hg). You could find them on [Brew](http://mxcl.github.com/homebrew/) or [MacPorts](http://www.macports.org)
 
 # Prepare environment
 
