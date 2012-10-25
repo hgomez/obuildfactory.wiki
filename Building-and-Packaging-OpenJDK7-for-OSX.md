@@ -1,3 +1,5 @@
+OSX build and packages scripts for OpenJDK7 on OSX will be under obuildfactory/openjdk7/macosx directory
+
 # Prepare environment
 
     mkdir openjdkathome
@@ -5,6 +7,8 @@
     git clone https://github.com/hgomez/obuildfactory.git`
 
 # Building OpenJDK
+
+Building is activated by XPACKAGE env var set to true
 
     cd openjdkathome
     XBUILD=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
@@ -42,8 +46,9 @@ Images tarballs could be used like any others Unix Java, ie :
     OpenJDK Runtime Environment (build 1.7.0-u10-b09-20121025)
     OpenJDK 64-Bit Server VM (build 23.6-b03, mixed mode)
 
-# Building & Packaging OpenJDK
+# Packaging OpenJDK
+
+Packaging is activated by XPACKAGE env var set to true
 
     cd openjdkathome
     XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
-
