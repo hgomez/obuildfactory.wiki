@@ -26,7 +26,7 @@ Note, XQuartz forgot to install X11 include in correct location so fix it with s
 
     mkdir openjdkathome
     cd openjdkathome
-    git clone https://github.com/hgomez/obuildfactory.git`
+    git clone https://github.com/hgomez/obuildfactory.git
 
 # Building OpenJDK
 
