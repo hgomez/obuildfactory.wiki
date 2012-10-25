@@ -82,3 +82,14 @@ Packaging is activated by XPACKAGE env var set to true
 
     cd openjdkathome
     XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
+
+DMG files are located under **OBF_DROP_DIR/openjdk7**
+OpenJDK7 will be installed under **/Library/Java/JavaVirtualMachines/1.7.0u.jdk**
+
+To test newly installed OpenJDK :
+
+    export JAVA_HOME=/Library/Java/JavaVirtualMachines/1.7.0u.jdk/Contents/Home
+    mbp-rico:openjdkathome henri$ java -version
+    openjdk version "1.7.0-u10-b09"
+    OpenJDK Runtime Environment (build 1.7.0-u10-b09-20121025)
+    OpenJDK 64-Bit Server VM (build 23.6-b03, mixed mode)
