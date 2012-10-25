@@ -1,7 +1,9 @@
 # Prepare environment
 `
 mkdir openjdkathome
+
 cd openjdkathome
+
 git clone https://github.com/hgomez/obuildfactory.git
 `
 
