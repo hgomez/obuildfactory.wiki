@@ -12,6 +12,17 @@ xcode should be activated via
 
 You could find them on [Brew](http://mxcl.github.com/homebrew/) or [MacPorts](http://www.macports.org)
 
+### X11
+
+X11 is required for building so it should installed on Lion.
+
+Mountain Lion didn't provide it anymore but hopefully [XQuartz](http://xquartz.macosforge.org) could be used.
+Note, XQuartz forgot to install X11 include in correct location so fix it with symlink
+
+   sudo ln -s /usr/X11/include/X11 /usr/include/X11
+
+
+
 # Prepare environment
 
     mkdir openjdkathome
