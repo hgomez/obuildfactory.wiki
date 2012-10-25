@@ -1,11 +1,8 @@
 # Prepare environment
-`
-mkdir openjdkathome
 
-cd openjdkathome
-
-git clone https://github.com/hgomez/obuildfactory.git
-`
+`mkdir openjdkathome`
+`cd openjdkathome`
+`git clone https://github.com/hgomez/obuildfactory.git`
 
 # Building OpenJDK
 `
@@ -56,4 +53,3 @@ OpenJDK 64-Bit Server VM (build 23.6-b03, mixed mode)
 cd openjdkathome
 XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
 `
-
