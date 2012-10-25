@@ -155,4 +155,4 @@ To test newly installed OpenJDK, set **JAVA_HOME**
 
 If your destination machine didn't have X11 installed and matching X11 used at build time, fontmanager won't works.
 
-Until OpenJDK dev team update build process to embed FreeType, be sure same X11 will be installed on destination machines.
+Until OpenJDK dev team update build process to embed FreeType, be sure same X11 will be installed on destination machines. Patches have been provided in mid October 2012, wait and see.
