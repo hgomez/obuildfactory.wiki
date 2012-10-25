@@ -74,7 +74,28 @@ Images tarballs could be used like any others Unix Java, ie :
 Bundle tarballs are designed for OSX integration and should be installed under **/Library/Java/JavaVirtualMachines**
 
     mbp-rico:openjdkathome henri$ tar xvfj OBF_DROP_DIR/openjdk7/j2sdk-bundle-x86_64-u10-b09-20121025.tar.bz2
-    
+    x jdk1.7.0.jdk/
+    x jdk1.7.0.jdk/Contents/
+    x jdk1.7.0.jdk/Contents/Home/
+    x jdk1.7.0.jdk/Contents/Info.plist
+    x jdk1.7.0.jdk/Contents/MacOS/
+    ...
+    x jdk1.7.0.jdk/Contents/Home/bin/schemagen
+    x jdk1.7.0.jdk/Contents/Home/bin/serialver
+    x jdk1.7.0.jdk/Contents/Home/bin/servertool
+    x jdk1.7.0.jdk/Contents/Home/bin/tnameserv
+    x jdk1.7.0.jdk/Contents/Home/bin/unpack200
+    x jdk1.7.0.jdk/Contents/Home/bin/wsgen
+    x jdk1.7.0.jdk/Contents/Home/bin/wsimport
+    x jdk1.7.0.jdk/Contents/Home/bin/xjc
+
+Set **JAVA_HOME** to test it :
+
+    mbp-rico:openjdkathome henri$ export JAVA_HOME=`pwd`/jdk1.7.0.jdk/Contents/Home
+    mbp-rico:openjdkathome henri$ java -version
+    openjdk version "1.7.0-u10-b09"
+    OpenJDK Runtime Environment (build 1.7.0-u10-b09-20121025)
+    OpenJDK 64-Bit Server VM (build 23.6-b03, mixed mode)
 
 # Packaging OpenJDK
 
@@ -86,7 +107,7 @@ Packaging is activated by **XPACKAGE** env var set to true
 DMG files are located under **OBF_DROP_DIR/openjdk7**
 OpenJDK7 will be installed under **/Library/Java/JavaVirtualMachines/1.7.0u.jdk**
 
-To test newly installed OpenJDK :
+To test newly installed OpenJDK, set **JAVA_HOME**
 
     export JAVA_HOME=/Library/Java/JavaVirtualMachines/1.7.0u.jdk/Contents/Home
     mbp-rico:openjdkathome henri$ java -version
