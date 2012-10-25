@@ -13,6 +13,27 @@ Building is activated by XPACKAGE env var set to true
     cd openjdkathome
     XBUILD=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
 
+After some minutes you should see this logs :
+    
+    #-- Build times ----------
+    Target all_product_build
+    Start 2012-10-25 22:10:11
+    End   2012-10-25 22:15:42
+    00:00:15 corba
+    00:00:06 hotspot
+    00:00:04 jaxp
+    00:00:07 jaxws
+    00:04:52 jdk
+    00:00:06 langtools
+    00:05:31 TOTAL
+    -------------------------
+    openjdk version "1.7.0-u10-b09"
+    OpenJDK Runtime Environment (build 1.7.0-u10-b09-20121025)
+    OpenJDK 64-Bit Server VM (build 23.6-b03, mixed mode)
+    openjdk version "1.7.0-u10-b09"
+    OpenJDK Runtime Environment (build 1.7.0-u10-b09-20121025)
+    OpenJDK 64-Bit Server VM (build 23.6-b03, mixed mode)
+
 You'll find JDK/JRE tarballs under OBF_DROP_DIR/openjdk7
 
     ls -l OBF_DROP_DIR/openjdk7
@@ -21,6 +42,8 @@ You'll find JDK/JRE tarballs under OBF_DROP_DIR/openjdk7
     -rw-r--r--  1 henri  staff  30734607 25 oct 21:44 j2re-image-x86_64-u10-b09-20121025.tar.bz2
     -rw-r--r--  1 henri  staff  63399134 25 oct 21:45 j2sdk-bundle-x86_64-u10-b09-20121025.tar.bz2
     -rw-r--r--  1 henri  staff  63407811 25 oct 21:44 j2sdk-image-x86_64-u10-b09-20121025.tar.bz2
+
+## Images tarballs
 
 Images tarballs could be used like any others Unix Java, ie :
 
@@ -45,6 +68,13 @@ Images tarballs could be used like any others Unix Java, ie :
     openjdk version "1.7.0-u10-b09"
     OpenJDK Runtime Environment (build 1.7.0-u10-b09-20121025)
     OpenJDK 64-Bit Server VM (build 23.6-b03, mixed mode)
+
+## Bundle tarballs
+
+Bundle tarballs are designed for OSX integration and should be installed under **/Library/Java/JavaVirtualMachines**
+
+    mbp-rico:openjdkathome henri$ tar xvfj OBF_DROP_DIR/openjdk7/j2sdk-bundle-x86_64-u10-b09-20121025.tar.bz2
+    
 
 # Packaging OpenJDK
 
