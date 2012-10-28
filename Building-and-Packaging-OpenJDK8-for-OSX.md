@@ -23,7 +23,7 @@ Note, XQuartz forgot to install X11 include in correct location so fix it with s
 
 ### Java 7
 
-Java 7 should be installed, you could use Oracle Java7 or OpenJDK7 built from OBuildfactory :-)
+Java 7 should be installed, you could use Oracle Java7 or [OpenJDK7](https://github.com/hgomez/obuildfactory/wiki/Building-and-Packaging-OpenJDK7-for-OSX) built from OBuildfactory :-)
 
 # Prepare environment
 
