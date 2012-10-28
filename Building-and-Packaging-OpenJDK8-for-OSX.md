@@ -129,7 +129,7 @@ Set **JAVA_HOME** to test it :
 Packaging is activated by **XPACKAGE** env var set to true
 
     cd ~/openjdkathome
-    XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
+    XBUILD=true XPACKAGE=true ./obuildfactory/openjdk8/macosx/standalone-job.sh
 
 DMG files are located under **OBF_DROP_DIR/openjdk8**
 OpenJDK8 will be installed under **/Library/Java/JavaVirtualMachines/1.8.0.jdk**
