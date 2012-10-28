@@ -24,15 +24,17 @@ Note, XQuartz forgot to install X11 include in correct location so fix it with s
 
 # Prepare environment
 
-    mkdir openjdkathome
-    cd openjdkathome
+For example, you want to build OpenJDKs in openjdkathome directory under your home directory.
+
+    mkdir ~/openjdkathome
+    cd ~/openjdkathome
     git clone https://github.com/hgomez/obuildfactory.git
 
 # Building OpenJDK
 
 Building is activated by **XBUILD** env var set to true
 
-    cd openjdkathome
+    cd ~/openjdkathome
     XBUILD=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
 
 After some minutes you should see this logs :
@@ -123,7 +125,7 @@ Set **JAVA_HOME** to test it :
 
 Packaging is activated by **XPACKAGE** env var set to true
 
-    cd openjdkathome
+    cd ~/openjdkathome
     XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
 
 DMG files are located under **OBF_DROP_DIR/openjdk7**
