@@ -159,9 +159,20 @@ Until OpenJDK dev team update build process to embed FreeType, be sure same X11 
 
 # Debug mode
 
-OpenJDK could be built with debug mode, called **fast-debug**. In this mode JVM will provide much more informations via flags like **-XX:+UnlockDiagnosticVMOptions -XX:+PrintAssembly**
+OpenJDK could be built with debug mode, called **fast-debug**. 
+
+In this mode JVM will provide much more informations via flags like **-XX:+UnlockDiagnosticVMOptions -XX:+PrintAssembly**
 
 To active debug mode, set XDEBUG to true ie :
 
     cd openjdkathome
     XDEBUG=true XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
+
+Debug Tarballs, DMGs and bundle dir will contains fast-debug 
+
+    -rw-r--r--@ 1 henri  staff  73115450 26 oct 18:09 OpenJDK-OSX-1.7-fastdebug-x86_64-jdk-u10-b09-20121026.dmg
+    -rw-r--r--@ 1 henri  staff    260314 26 oct 18:09 OpenJDK-OSX-1.7-fastdebug-x86_64-jre-u10-b09-20121026.dmg
+    -rw-r--r--  1 henri  staff  30743316 26 oct 18:08 j2re-bundle-fastdebug-x86_64-u10-b09-20121026.tar.bz2
+    -rw-r--r--  1 henri  staff        46 26 oct 18:07 j2re-image-fastdebug-x86_64-u10-b09-20121026.tar.bz2
+    -rw-r--r--  1 henri  staff  63394792 26 oct 18:08 j2sdk-bundle-fastdebug-x86_64-u10-b09-20121026.tar.bz2
+    -rw-r--r--  1 henri  staff        46 26 oct 18:07 j2sdk-image-fastdebug-x86_64-u10-b09-20121026.tar.bz2
