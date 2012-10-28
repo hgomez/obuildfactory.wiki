@@ -167,7 +167,7 @@ In this mode JVM will provide much more informations via flags like **-XX:+Unloc
 
 To active debug mode, set XDEBUG to true ie :
 
-    cd openjdkathome
+    cd ~/openjdkathome
     XDEBUG=true XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
 
 Debug Tarballs, DMGs and bundle dir will contains fastdebug :
