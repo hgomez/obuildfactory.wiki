@@ -180,4 +180,6 @@ Debug Tarballs, DMGs and bundle dir will contains fastdebug :
 Debug packages install names also include fastdebug, allowing to install release and debug packages at same time :
 
     /Library/Java/JavaVirtualMachines/1.7.0u.jdk/
+    /Library/Java/JavaVirtualMachines/1.7.0u.jre/
     /Library/Java/JavaVirtualMachines/1.7.0u-fastdebug.jdk/
+    /Library/Java/JavaVirtualMachines/1.7.0u-fastdebug.jre/
