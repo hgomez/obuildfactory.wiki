@@ -150,13 +150,13 @@ To test newly installed OpenJDK, set **JAVA_HOME**
 
     mbp-rico:obuildfactory henri$ otool -L /Library/Java/JavaVirtualMachines/1.8.0.jdk/Contents/Home/jre/lib/libfontmanager.dylib 
     /Library/Java/JavaVirtualMachines/1.8.0.jdk/Contents/Home/jre/lib/libfontmanager.dylib:
-    @rpath/libfontmanager.dylib (compatibility version 1.0.0, current version 1.0.0)
-    /opt/X11/lib/libfreetype.6.dylib (compatibility version 15.0.0, current version 15.1.0)
-    @rpath/libawt.dylib (compatibility version 1.0.0, current version 1.0.0)
-    /usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 169.3.0)
-    /usr/lib/libstdc++.6.dylib (compatibility version 7.0.0, current version 56.0.0)
-    @rpath/libjava.dylib (compatibility version 1.0.0, current version 1.0.0)
-    @rpath/libjvm.dylib (compatibility version 1.0.0, current version 1.0.0)
+	@rpath/libfontmanager.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/opt/X11/lib/libfreetype.6.dylib (compatibility version 15.0.0, current version 15.1.0)
+	@rpath/libawt.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 169.3.0)
+	/usr/lib/libstdc++.6.dylib (compatibility version 7.0.0, current version 56.0.0)
+	@rpath/libjava.dylib (compatibility version 1.0.0, current version 1.0.0)
+	@rpath/libjvm.dylib (compatibility version 1.0.0, current version 1.0.0)
 
 If your destination machine didn't have X11 installed and matching X11 used at build time, fontmanager won't works.
 
