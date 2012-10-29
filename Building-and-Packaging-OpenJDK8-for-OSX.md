@@ -1,4 +1,4 @@
-Some pre-requisites are required to build **OpenJDK8** on **OSX**.
+Some pre-requisites are required to build [OpenJDK8](http://hg.openjdk.java.net/jdk8/jdk8) on **OSX**.
 
 ### XCode
 
