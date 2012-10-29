@@ -1,1 +1,1 @@
-Welcome to the obuildfactory wiki!
+Welcome to the OBuildFactory wiki!
