@@ -54,27 +54,27 @@ After some minutes you should see this logs :
     00:00:06 langtools
     00:05:31 TOTAL
     -------------------------
-    openjdk version "1.8.0-b62"
-    OpenJDK Runtime Environment (build 1.8.0-b62-20121028)
-    OpenJDK 64-Bit Server VM (build 25.0-b06, mixed mode)
-    openjdk version "1.8.0-b62"
-    OpenJDK Runtime Environment (build 1.8.0-b62-20121028)
-    OpenJDK 64-Bit Server VM (build 25.0-b06, mixed mode)
+    openjdk version "1.8.0-lambda-b56"
+    OpenJDK Runtime Environment (build 1.8.0-lambda-b56-20121029)
+    OpenJDK 64-Bit Server VM (build 25.0-b05, mixed mode)
+    openjdk version "1.8.0-lambda-b56"
+    OpenJDK Runtime Environment (build 1.8.0-lambda-b56-20121029)
+    OpenJDK 64-Bit Server VM (build 25.0-b05, mixed mode)
 
 You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk8-lambda**
 
     ls -l OBF_DROP_DIR/openjdk8-lambda
     total 388056
-    -rw-r--r--  1 henri  staff  33413695 28 oct 19:01 j2re-bundle-x86_64-b62-20121028.tar.bz2
-    -rw-r--r--  1 henri  staff  33418087 28 oct 19:01 j2re-image-x86_64-b62-20121028.tar.bz2
-    -rw-r--r--  1 henri  staff  65930593 28 oct 19:01 j2sdk-bundle-x86_64-b62-20121028.tar.bz2
-    -rw-r--r--  1 henri  staff  65915985 28 oct 19:00 j2sdk-image-x86_64-b62-20121028.tar.bz2
+    -rw-r--r--  1 henri  staff  33413695 28 oct 19:01 j2re-bundle-x86_64-b56-20121028.tar.bz2
+    -rw-r--r--  1 henri  staff  33418087 28 oct 19:01 j2re-image-x86_64-b56-20121028.tar.bz2
+    -rw-r--r--  1 henri  staff  65930593 28 oct 19:01 j2sdk-bundle-x86_64-b56-20121028.tar.bz2
+    -rw-r--r--  1 henri  staff  65915985 28 oct 19:00 j2sdk-image-x86_64-b56-20121028.tar.bz2
 
 ## Images tarballs
 
 Images tarballs could be used like any others Unix Java, ie :
 
-    mbp-rico:openjdkathome henri$ tar xvfj OBF_DROP_DIR/openjdk8-lambda/j2sdk-image-x86_64-b62-20121028.tar.bz2
+    mbp-rico:openjdkathome henri$ tar xvfj OBF_DROP_DIR/openjdk8-lambda/j2sdk-image-x86_64-b56-20121028.tar.bz2
     x j2sdk-image/
     x j2sdk-image/ASSEMBLY_EXCEPTION
     x j2sdk-image/bin/
@@ -92,15 +92,15 @@ Images tarballs could be used like any others Unix Java, ie :
     x j2sdk-image/bin/xjc
 
     mbp-rico:openjdkathome henri$ ./j2sdk-image/bin/java -version
-    openjdk version "1.8.0-b62"
-    OpenJDK Runtime Environment (build 1.8.0-b62-20121028)
-    OpenJDK 64-Bit Server VM (build 25.0-b06, mixed mode)
+    openjdk version "1.8.0-lambda-b56"
+    OpenJDK Runtime Environment (build 1.8.0-lambda-b56-20121029)
+    OpenJDK 64-Bit Server VM (build 25.0-b05, mixed mode)
 
 ## Bundle tarballs
 
 Bundle tarballs are designed for OSX integration and should be installed under **/Library/Java/JavaVirtualMachines**
 
-    mbp-rico:openjdkathome henri$ tar xvfj OBF_DROP_DIR/openjdk8-lambda/j2sdk-bundle-x86_64-b62-20121028.tar.bz2
+    mbp-rico:openjdkathome henri$ tar xvfj OBF_DROP_DIR/openjdk8-lambda/j2sdk-bundle-x86_64-b56-20121028.tar.bz2
     x jdk1.8.0.jdk/
     x jdk1.8.0.jdk/Contents/
     x jdk1.8.0.jdk/Contents/Home/
@@ -120,9 +120,9 @@ Set **JAVA_HOME** to test it :
 
     mbp-rico:openjdkathome henri$ export JAVA_HOME=`pwd`/jdk1.8.0.jdk/Contents/Home
     mbp-rico:openjdkathome henri$ java -version
-    openjdk version "1.8.0-b62"
-    OpenJDK Runtime Environment (build 1.8.0-b62-20121028)
-    OpenJDK 64-Bit Server VM (build 25.0-b06, mixed mode)
+    openjdk version "1.8.0-lambda-b56"
+    OpenJDK Runtime Environment (build 1.8.0-lambda-b56-20121029)
+    OpenJDK 64-Bit Server VM (build 25.0-b05, mixed mode)
 
 # Packaging OpenJDK
 
@@ -138,9 +138,9 @@ To test newly installed OpenJDK, set **JAVA_HOME**
 
     export JAVA_HOME=/Library/Java/JavaVirtualMachines/1.8.0-lambda.jdk/Contents/Home
     mbp-rico:openjdkathome henri$ java -version
-    openjdk version "1.8.0-b62"
-    OpenJDK Runtime Environment (build 1.8.0-b62-20121028)
-    OpenJDK 64-Bit Server VM (build 25.0-b06, mixed mode)
+    openjdk version "1.8.0-lambda-b56"
+    OpenJDK Runtime Environment (build 1.8.0-lambda-b56-20121029)
+    OpenJDK 64-Bit Server VM (build 25.0-b05, mixed mode)
 
 # Potential issues
 
@@ -175,12 +175,12 @@ To active debug mode, set XDEBUG to true ie :
 
 Debug Tarballs, DMGs and bundle dir will contains fastdebug :
 
-    -rw-r--r--@ 1 henri  staff  73115450 26 oct 18:09 OpenJDK-OSX-1.8-lambda-fastdebug-x86_64-jdk-b62-20121028.dmg
-    -rw-r--r--@ 1 henri  staff    260314 26 oct 18:09 OpenJDK-OSX-1.8-lambda-fastdebug-x86_64-jre-b62-20121028.dmg
-    -rw-r--r--  1 henri  staff  30743316 26 oct 18:08 j2re-bundle-fastdebug-x86_64-b62-20121028.bz2
-    -rw-r--r--  1 henri  staff        46 26 oct 18:07 j2re-image-fastdebug-x86_64-b62-20121028.tar.bz2
-    -rw-r--r--  1 henri  staff  63394792 26 oct 18:08 j2sdk-bundle-fastdebug-x86_64-b62-20121028.tar.bz2
-    -rw-r--r--  1 henri  staff        46 26 oct 18:07 j2sdk-image-fastdebug-x86_64-b62-20121028.tar.bz2
+    -rw-r--r--@ 1 henri  staff  73115450 26 oct 18:09 OpenJDK-OSX-1.8-lambda-fastdebug-x86_64-jdk-b56-20121028.dmg
+    -rw-r--r--@ 1 henri  staff    260314 26 oct 18:09 OpenJDK-OSX-1.8-lambda-fastdebug-x86_64-jre-b56-20121028.dmg
+    -rw-r--r--  1 henri  staff  30743316 26 oct 18:08 j2re-bundle-fastdebug-x86_64-b56-20121028.bz2
+    -rw-r--r--  1 henri  staff        46 26 oct 18:07 j2re-image-fastdebug-x86_64-b56-20121028.tar.bz2
+    -rw-r--r--  1 henri  staff  63394792 26 oct 18:08 j2sdk-bundle-fastdebug-x86_64-b56-20121028.tar.bz2
+    -rw-r--r--  1 henri  staff        46 26 oct 18:07 j2sdk-image-fastdebug-x86_64-b56-20121028.tar.bz2
 
 Debug packages install names also include fastdebug, allowing to install release and debug packages at same time :
 
