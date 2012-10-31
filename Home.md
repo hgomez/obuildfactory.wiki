@@ -21,16 +21,16 @@ You may encounter build errors and they should be reported to OpenJDK projects m
 
 ### OpenJDK 8
 
-* [jdk8](http://mail.openjdk.java.net/mailman/listinfo/jdk8-dev)
+* [jdk8-dev](http://mail.openjdk.java.net/mailman/listinfo/jdk8-dev)
 
 ### OpenJDK 8 with Lambda
 
-* [jdk8](http://mail.openjdk.java.net/mailman/listinfo/lambda-dev)
+* [lambda-dev](http://mail.openjdk.java.net/mailman/listinfo/lambda-dev)
 
 ### OpenJDK 8 with Jigsaw
 
-* [jdk8](http://mail.openjdk.java.net/mailman/listinfo/jigsaw-dev)
+* [jigsaw-dev](http://mail.openjdk.java.net/mailman/listinfo/jigsaw-dev)
 
 ### OSX related issues
 
-* [macosx-port](http://mail.openjdk.java.net/mailman/listinfo/macosx-port-dev)
+* [macosx-port-dev](http://mail.openjdk.java.net/mailman/listinfo/macosx-port-dev)
