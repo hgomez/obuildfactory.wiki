@@ -185,3 +185,15 @@ Debug packages install names also include fastdebug, allowing to install release
     /Library/Java/JavaVirtualMachines/1.7.0u.jre/
     /Library/Java/JavaVirtualMachines/1.7.0u-fastdebug.jdk/
     /Library/Java/JavaVirtualMachines/1.7.0u-fastdebug.jre/
+
+# Clean vs Incremental build 
+
+By default, build are performed in incremental mode, ie only updated code is recompiled, reducing overall build time. 
+
+But experience in OpenJDK show that weird things happens sometimes and it's better to start from scratch and perform a clean build.
+
+To activate clean mode, use **XCLEAN** env var ie :
+
+
+    cd ~/openjdkathome
+    XCLEAN=true XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
