@@ -12,6 +12,12 @@ xcode should be activated via xcode-select
 
 You could find them on [Brew](http://mxcl.github.com/homebrew/) or [MacPorts](http://www.macports.org) sites.
 
+### Ruby
+
+Ruby 1.9 have issues in build so you should be sure Ruby 1.8 is used. If you're using rbenv, you could use :
+
+    rbenv local system
+
 ### X11
 
 X11 is required for building so it should installed on Lion.
