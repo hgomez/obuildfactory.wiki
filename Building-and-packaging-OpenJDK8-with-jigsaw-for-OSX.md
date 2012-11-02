@@ -1,4 +1,3 @@
-
 Some pre-requisites are required to build [OpenJDK8 with jigsaw](http://hg.openjdk.java.net/jigsaw/jigsaw) on **OSX**.
 
 ### XCode
@@ -149,8 +148,6 @@ To test newly installed OpenJDK, set **JAVA_HOME**
     openjdk version "1.8.0-b48"
     OpenJDK Runtime Environment (build 1.8.0-b48-20121102)
     OpenJDK 64-Bit Server VM (build 24.0-b16, mixed mode)
-
-# Potential issues
 
 # Debug mode
 
