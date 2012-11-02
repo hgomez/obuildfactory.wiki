@@ -135,7 +135,7 @@ Set **JAVA_HOME** to test it :
 Packaging is activated by **XPACKAGE** env var set to true
 
     cd ~/openjdkathome
-    XBUILD=true XPACKAGE=true ./obuildfactory/openjdk8/macosx/standalone-job.sh
+    XBUILD=true XPACKAGE=true ./obuildfactory/openjdk8-lambda/macosx/standalone-job.sh
 
 DMG files are located under **OBF_DROP_DIR/openjdk8-lambda**
 
@@ -148,26 +148,6 @@ To test newly installed OpenJDK, set **JAVA_HOME**
     openjdk version "1.8.0-lambda-b56"
     OpenJDK Runtime Environment (build 1.8.0-lambda-b56-20121029)
     OpenJDK 64-Bit Server VM (build 25.0-b05, mixed mode)
-
-# Potential issues
-
-## FreeType
-
-**FreeType 2.3+** is required by libfontmanager.dylib and referenced by dylib found during build. 
-
-    mbp-rico:obuildfactory henri$ otool -L /Library/Java/JavaVirtualMachines/1.8.0-lambda.jdk/Contents/Home/jre/lib/libfontmanager.dylib 
-    /Library/Java/JavaVirtualMachines/1.8.0-lambda.jdk/Contents/Home/jre/lib/libfontmanager.dylib:
-	@rpath/libfontmanager.dylib (compatibility version 1.0.0, current version 1.0.0)
-	/opt/X11/lib/libfreetype.6.dylib (compatibility version 15.0.0, current version 15.1.0)
-	@rpath/libawt.dylib (compatibility version 1.0.0, current version 1.0.0)
-	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 169.3.0)
-	/usr/lib/libstdc++.6.dylib (compatibility version 7.0.0, current version 56.0.0)
-	@rpath/libjava.dylib (compatibility version 1.0.0, current version 1.0.0)
-	@rpath/libjvm.dylib (compatibility version 1.0.0, current version 1.0.0)
-
-If your destination machine didn't have X11 installed and matching X11 used at build time, fontmanager won't works.
-
-Until OpenJDK dev team update build process to embed FreeType, be sure same X11 will be installed on destination machines. Patches have been provided in mid October 2012, wait and see.
 
 # Debug mode
 
