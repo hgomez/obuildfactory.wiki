@@ -95,7 +95,7 @@ Images tarballs could be used like any others Unix Java, ie :
     x j2sdk-image/bin/wsimport
     x j2sdk-image/bin/xjc
 
-    mbp-rico:openjdkathome henri$ ./j2sdk-image/bin/java -version
+    opensuse-rico:openjdkathome henri$ ./j2sdk-image/bin/java -version
     openjdk version "1.7.0-u12-b01"
     OpenJDK Runtime Environment (build 1.7.0-u12-b01-20121109)
     OpenJDK 64-Bit Server VM (build 24.0-b24, mixed mode)
