@@ -1,3 +1,5 @@
+Some pre-requisites are required to build OpenJDK7 on Linux
+
 # Build and package pre-requisites
 
 ## openSUSE / SLES
