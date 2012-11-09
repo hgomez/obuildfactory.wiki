@@ -70,9 +70,8 @@ After some minutes you should see this logs :
 You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk7**
 
     ls -l OBF_DROP_DIR/openjdk7
-
-## Images tarballs
-
     total 276092
     -rw-r--r-- 1 root root 124458037 Nov  9 17:47 j2re-image-x86_64.tar.bz2
     -rw-r--r-- 1 root root 157968523 Nov  9 17:47 j2sdk-image-x86_64.tar.bz2
+
+## Images tarballs
