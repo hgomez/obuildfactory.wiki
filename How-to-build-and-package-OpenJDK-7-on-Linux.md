@@ -156,4 +156,4 @@ To activate clean mode, use **XCLEAN** env var ie :
 
 
     cd ~/openjdkathome
-    XCLEAN=true XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
+    XCLEAN=true XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/linux/standalone-job.sh
