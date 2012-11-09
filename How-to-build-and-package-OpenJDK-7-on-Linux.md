@@ -12,7 +12,7 @@ Ensure **JAVA_HOME** env var point to a valid JDK location
     sudo zypper install ccache make gcc gcc-c++ ca-certificates-cacert ca-certificates-mozilla
     sudo zypper install libstdc++-devel alsa-devel cups-devel xorg-x11-devel libjpeg62-devel giflib-devel 
     sudo zypper install curl rpm gpg
-    sudo zypper install java-1_6_0-openjdk-devel (or java-1_7_0-openjdk)
+    sudo zypper install java-1_6_0-openjdk-devel (or java-1_7_0-openjdk-devel)
 
 ## CentOS 5/6
 
