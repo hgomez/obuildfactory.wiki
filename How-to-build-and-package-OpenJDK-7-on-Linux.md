@@ -71,7 +71,31 @@ You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk7**
 
     ls -l OBF_DROP_DIR/openjdk7
     total 276092
-    -rw-r--r-- 1 root root 124458037 Nov  9 17:47 j2re-image-x86_64.tar.bz2
-    -rw-r--r-- 1 root root 157968523 Nov  9 17:47 j2sdk-image-x86_64.tar.bz2
+    -rw-r--r-- 1 root root 124458037 Nov  9 17:47 j2re-image-x86_64-u12-b01-20121109.tar.bz2
+    -rw-r--r-- 1 root root 157968523 Nov  9 17:47 j2sdk-image-x86_64-u12-b01-20121109.tar.bz2
 
 ## Images tarballs
+
+Images tarballs could be used like any others Unix Java, ie :
+
+    mbp-rico:openjdkathome henri$ tar xvfj OBF_DROP_DIR/openjdk7/j2sdk-image-x86_64-u12-b01-20121109.tar.bz2
+    x j2sdk-image/
+    x j2sdk-image/ASSEMBLY_EXCEPTION
+    x j2sdk-image/bin/
+    x j2sdk-image/demo/
+    x j2sdk-image/include/
+    x j2sdk-image/jre/
+    x j2sdk-image/lib/
+    x j2sdk-image/LICENSE
+    x j2sdk-image/man/
+    ...
+    x j2sdk-image/bin/tnameserv
+    x j2sdk-image/bin/unpack200
+    x j2sdk-image/bin/wsgen
+    x j2sdk-image/bin/wsimport
+    x j2sdk-image/bin/xjc
+
+    mbp-rico:openjdkathome henri$ ./j2sdk-image/bin/java -version
+    openjdk version "1.7.0-u12-b01"
+    OpenJDK Runtime Environment (build 1.7.0-u12-b01-20121109)
+    OpenJDK 64-Bit Server VM (build 24.0-b24, mixed mode)
