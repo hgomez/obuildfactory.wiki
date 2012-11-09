@@ -107,11 +107,10 @@ Images tarballs could be used like any others Unix Java, ie :
 # Packaging OpenJDK
 
 Packaging is activated by **XPACKAGE** env var set to true.
-
-For now, only RPM packaging is available (DEB contributions welcomed).
+For now, only **RPM** packaging is support (DEB contributions welcomed).
 
     cd ~/openjdkathome
-    XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
+    XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/linux/standalone-job.sh
 
 RPM files are located under **OBF_DROP_DIR/openjdk7/RPMS/**
 
