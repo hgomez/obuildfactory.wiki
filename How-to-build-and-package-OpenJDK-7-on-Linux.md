@@ -2,6 +2,8 @@ Some pre-requisites are required to build OpenJDK7 on Linux
 
 # Build and package pre-requisites
 
+Be sure to have git, mercurial, gcc/g++, make and required libs and tools installed. 
+
 ## openSUSE / SLES
 
     sudo zypper install git-core mercurial zip bzip2 unzip tar 
