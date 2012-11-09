@@ -11,7 +11,7 @@ Ensure **JAVA_HOME** env var point to a valid JDK location
     sudo zypper install git-core mercurial zip bzip2 unzip tar 
     sudo zypper install ccache make gcc gcc-c++ ca-certificates-cacert ca-certificates-mozilla
     sudo zypper install libstdc++-devel alsa-devel cups-devel xorg-x11-devel libjpeg62-devel giflib-devel 
-    sudo zypper install curl rpm gpg
+    sudo zypper install curl rpm-build gpg
     sudo zypper install java-1_6_0-openjdk-devel (or java-1_7_0-openjdk-devel)
 
 ## CentOS 5/6
@@ -99,3 +99,61 @@ Images tarballs could be used like any others Unix Java, ie :
     openjdk version "1.7.0-u12-b01"
     OpenJDK Runtime Environment (build 1.7.0-u12-b01-20121109)
     OpenJDK 64-Bit Server VM (build 24.0-b24, mixed mode)
+
+# Packaging OpenJDK
+
+Packaging is activated by **XPACKAGE** env var set to true
+
+    cd ~/openjdkathome
+    XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
+
+RPM files are located under **OBF_DROP_DIR/openjdk7/RPMS/**
+
+    opensuse-rico:~/openjdkathome # ls -l OBF_DROP_DIR/openjdk7/RPMS/x86_64/
+    total 74872
+    -rw-r--r-- 1 root root 30855929 Nov  9 18:32 jdk-1.7.0-openjdk-x86_64-1.7.0.u12.b01-1.x86_64.rpm
+    -rw-r--r-- 1 root root    12951 Nov  9 18:32 jdk-1.7.0-openjdk-x86_64-db-1.7.0.u12.b01-1.x86_64.rpm
+    -rw-r--r-- 1 root root  1897421 Nov  9 18:32 jdk-1.7.0-openjdk-x86_64-demo-1.7.0.u12.b01-1.x86_64.rpm
+    -rw-r--r-- 1 root root   371827 Nov  9 18:32 jdk-1.7.0-openjdk-x86_64-sample-1.7.0.u12.b01-1.x86_64.rpm
+    -rw-r--r-- 1 root root 20661616 Nov  9 18:32 jdk-1.7.0-openjdk-x86_64-src-1.7.0.u12.b01-1.x86_64.rpm
+    -rw-r--r-- 1 root root 22755469 Nov  9 18:32 jre-1.7.0-openjdk-x86_64-1.7.0.u12.b01-1.x86_64.rpm
+
+OpenJDK7 will be installer under **/opt/obuildfactory/jdk-1.7.0-openjdk-x86_64** or **/opt/obuildfactory/jdk-1.7.0-openjdk-i586**
+
+To test newly installed OpenJDK, set **PATH**
+
+    opensuse-rico:openjdkathome henri$ export PATH=/opt/obuildfactory/jdk-1.7.0-openjdk-x86_64/bin:$PATH
+    opensuse-rico:openjdkathome henri$ java -version
+    openjdk version "1.7.0-u12-b01"
+    OpenJDK Runtime Environment (build 1.7.0-u12-b01-20121109)
+    OpenJDK 64-Bit Server VM (build 24.0-b24, mixed mode)
+
+# Debug mode
+
+OpenJDK could be built with debug mode, called **fast-debug**. 
+
+In this mode JVM will provide much more informations via flags like **-XX:+UnlockDiagnosticVMOptions -XX:+PrintAssembly**
+
+To active debug mode, set XDEBUG to true ie :
+
+    cd ~/openjdkathome
+    XDEBUG=true XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/linux/standalone-job.sh
+
+Debug Tarballs, RPMs will contains fastdebug :
+
+    ls -l OBF_DROP_DIR/openjdk7
+    total 276092
+    -rw-r--r-- 1 root root 124458037 Nov  9 17:47 j2re-image-fastdebug-x86_64-u12-b01-20121109.tar.bz2
+    -rw-r--r-- 1 root root 157968523 Nov  9 17:47 j2sdk-image-fastdebug-x86_64-u12-b01-20121109.tar.bz2
+
+# Clean vs Incremental build 
+
+By default, build are performed in incremental mode, ie only updated code is recompiled, reducing overall build time. 
+
+But experience in OpenJDK show that weird things happens sometimes and it's better to start from scratch and perform a clean build.
+
+To activate clean mode, use **XCLEAN** env var ie :
+
+
+    cd ~/openjdkathome
+    XCLEAN=true XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
