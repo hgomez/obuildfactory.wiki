@@ -5,7 +5,7 @@ Some pre-requisites are required to build OpenJDK7 on Linux
 ## openSUSE / SLES
 
     sudo zypper install git-core mercurial zip bzip2 unzip tar 
-    sudo zypper install ccache make gcc gcc-c++ ca-certificates-cacert
+    sudo zypper install ccache make gcc gcc-c++ ca-certificates-cacert ca-certificates-mozilla
     sudo zypper install libstdc++-devel alsa-devel cups-devel xorg-x11-devel libjpeg62-devel giflib-devel 
     sudo zypper install rpm gpg
 
