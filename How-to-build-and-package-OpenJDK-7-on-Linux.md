@@ -1,4 +1,4 @@
-# Pre-requisites
+# Build and package pre-requisites
 
 ## openSUSE / SLES
 
