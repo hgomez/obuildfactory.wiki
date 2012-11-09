@@ -106,7 +106,9 @@ Images tarballs could be used like any others Unix Java, ie :
 
 # Packaging OpenJDK
 
-Packaging is activated by **XPACKAGE** env var set to true
+Packaging is activated by **XPACKAGE** env var set to true.
+
+For now, only RPM packaging is available (DEB contributions welcomed).
 
     cd ~/openjdkathome
     XBUILD=true XPACKAGE=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
