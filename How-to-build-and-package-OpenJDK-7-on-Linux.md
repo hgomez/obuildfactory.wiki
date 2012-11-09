@@ -4,6 +4,7 @@ Some pre-requisites are required to build OpenJDK7 on Linux
 
 Be sure to have git, mercurial, gcc/g++, make and required libs and some mandatory tools installed.
 Java 6 or 7 should be installed. 
+Ensure **JAVA_HOME** env var point to a valid JDK location
 
 ## openSUSE / SLES
 
