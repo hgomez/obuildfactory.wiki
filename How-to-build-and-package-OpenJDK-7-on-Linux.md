@@ -49,25 +49,30 @@ After some minutes you should see this logs :
     
     #-- Build times ----------
     Target all_product_build
-    Start 2012-10-25 22:10:11
-    End   2012-10-25 22:15:42
-    00:00:15 corba
-    00:00:06 hotspot
-    00:00:04 jaxp
-    00:00:07 jaxws
-    00:04:52 jdk
-    00:00:06 langtools
-    00:05:31 TOTAL
+    Start 2012-11-09 16:33:27
+    End   2012-11-09 17:46:09
+    00:04:46 corba
+    00:29:46 hotspot
+    00:00:41 jaxp
+    00:00:53 jaxws
+    00:35:09 jdk
+    00:01:27 langtools
+    01:12:42 TOTAL
     -------------------------
-    openjdk version "1.7.0-u10-b09"
-    OpenJDK Runtime Environment (build 1.7.0-u10-b09-20121025)
-    OpenJDK 64-Bit Server VM (build 23.6-b03, mixed mode)
-    openjdk version "1.7.0-u10-b09"
-    OpenJDK Runtime Environment (build 1.7.0-u10-b09-20121025)
-    OpenJDK 64-Bit Server VM (build 23.6-b03, mixed mode)
+    make[1]: Leaving directory `/root/openjdkathome/sources/openjdk7'
+    openjdk version "1.7.0-u12-b01"
+    OpenJDK Runtime Environment (build 1.7.0-u12-b01-20121109)
+    OpenJDK 64-Bit Server VM (build 24.0-b24, mixed mode)
+    openjdk version "1.7.0-u12-b01"
+    OpenJDK Runtime Environment (build 1.7.0-u12-b01-20121109)
+    OpenJDK 64-Bit Server VM (build 24.0-b24, mixed mode)
 
 You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk7**
 
     ls -l OBF_DROP_DIR/openjdk7
 
 ## Images tarballs
+
+    total 276092
+    -rw-r--r-- 1 root root 124458037 Nov  9 17:47 j2re-image-x86_64.tar.bz2
+    -rw-r--r-- 1 root root 157968523 Nov  9 17:47 j2sdk-image-x86_64.tar.bz2
