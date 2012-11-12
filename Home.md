@@ -16,7 +16,7 @@ It's easy to build OpenJDKs at home on Linux and OSX, here are some tutorials.
 
 ## Problems while building OpenJDKs
 
-You may encounter build errors and they should be reported to OpenJDK projects mailing lists :
+You may encounter build errors and they should be reported to [OpenJDK projects mailing lists](http://mail.openjdk.java.net/mailman/listinfo) :
 
 ### OpenJDK 7
 
