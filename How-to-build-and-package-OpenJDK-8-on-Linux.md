@@ -53,8 +53,8 @@ After some minutes you should see this logs :
     
     #-- Build times ----------
     Target all_product_build
-    Start 2012-11-09 16:33:27
-    End   2012-11-09 17:46:09
+    Start 2012-12-19 21:33:27
+    End   2012-12-19 21:46:09
     00:04:46 corba
     00:29:46 hotspot
     00:00:41 jaxp
@@ -75,5 +75,5 @@ You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk8**
 
     ls -l OBF_DROP_DIR/openjdk8
     total 267180
-    -rw-r--r-- 1 henri henri 120085110 déc.  19 18:25 j2re-image-x86_64-b68-20121219.tar.bz2
-    -rw-r--r-- 1 henri henri 153501403 déc.  19 18:24 j2sdk-image-x86_64-b68-20121219.tar.bz2
+    -rw-r--r-- 1 henri henri 120085110 dec.  19 18:25 j2re-image-x86_64-b68-20121219.tar.bz2
+    -rw-r--r-- 1 henri henri 153501403 dec.  19 18:24 j2sdk-image-x86_64-b68-20121219.tar.bz2
