@@ -6,6 +6,8 @@ It's easy to build OpenJDKs at home on Linux and OSX, here are some tutorials.
 
 [How to build and package OpenJDK 7 on Linux](https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK-7-on-Linux)
 
+[How to build and package OpenJDK 8 on Linux](https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK-8-on-Linux)
+
 [How to build and package OpenJDK 7 on OSX](https://github.com/hgomez/obuildfactory/wiki/Building-and-Packaging-OpenJDK7-for-OSX)
 
 [How to build and package OpenJDK 8 on OSX](https://github.com/hgomez/obuildfactory/wiki/Building-and-Packaging-OpenJDK8-for-OSX)
