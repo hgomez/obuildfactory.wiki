@@ -77,3 +77,14 @@ You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk8**
     total 267180
     -rw-r--r-- 1 henri henri 120085110 dec.  19 18:25 j2re-image-x86_64-b68-20121219.tar.bz2
     -rw-r--r-- 1 henri henri 153501403 dec.  19 18:24 j2sdk-image-x86_64-b68-20121219.tar.bz2
+
+# Clean vs Incremental build 
+
+By default, build are performed in incremental mode, ie only updated code is recompiled, reducing overall build time. 
+
+But experience in OpenJDK show that weird things happens sometimes and it's better to start from scratch and perform a clean build.
+
+To activate clean mode, use **XCLEAN** env var ie :
+
+    cd ~/openjdkathome
+    XCLEAN=true XBUILD=true XPACKAGE=true ./obuildfactory/openjdk8/linux/standalone-job.sh
