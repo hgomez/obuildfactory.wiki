@@ -87,4 +87,4 @@ But experience in OpenJDK show that weird things happens sometimes and it's bett
 To activate clean mode, use **XCLEAN** env var ie :
 
     cd ~/openjdkathome
-    XCLEAN=true XBUILD=true XPACKAGE=true ./obuildfactory/openjdk8/linux/standalone-job.sh
+    XCLEAN=true XBUILD=true ./obuildfactory/openjdk8/linux/standalone-job.sh
