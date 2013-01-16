@@ -13,7 +13,7 @@ Ensure **JAVA_HOME** env var point to a valid JDK location, example for openSUSE
 ## openSUSE / SLES
 
     sudo zypper install git-core mercurial zip bzip2 unzip tar 
-    sudo zypper install ccache make gcc gcc-c++ ca-certificates-cacert ca-certificates-mozilla
+    sudo zypper install autoconf ccache make gcc gcc-c++ ca-certificates-cacert ca-certificates-mozilla
     sudo zypper install libstdc++-devel alsa-devel cups-devel xorg-x11-devel libjpeg62-devel giflib-devel 
     sudo zypper install curl rpm-build gpg
     sudo zypper install java-1_6_0-openjdk-devel (or java-1_7_0-openjdk-devel)
@@ -21,7 +21,7 @@ Ensure **JAVA_HOME** env var point to a valid JDK location, example for openSUSE
 ## CentOS 5/6
 
     sudo yum install git-core mercurial zip bzip2 unzip tar 
-    sudo yum install ccache make gcc gcc-c++ libstdc++-devel 
+    sudo yum install autoconf ccache make gcc gcc-c++ libstdc++-devel 
     sudo yum install alsa-lib-devel cups-devel libX11-devel libXext-devel libXt-devel libXrender-devel libXtst-devel libXi-devel libjpeg-devel giflib-devel freetype-devel
     sudo yum install curl rpm-build gpg
     sudo yum install java-1.6.0-openjdk-devel (or java-1.7.0-openjdk-devel)
@@ -29,7 +29,7 @@ Ensure **JAVA_HOME** env var point to a valid JDK location, example for openSUSE
 ## Fedora 16/17
 
     sudo yum install git-core mercurial zip bzip2 unzip tar 
-    sudo yum install ccache make gcc gcc-c++ 
+    sudo yum install autoconf ccache make gcc gcc-c++ 
     sudo yum install libstdc++-devel libstdc++-static alsa-lib-devel cups-devel libX11-devel libXext-devel libXt-devel libXrender-devel libXtst-devel libXi-devel libjpeg-devel giflib-devel freetype-devel 
     sudo yum install curl rpm-build gpg rpmbuild rpm-sign
     sudo yum install java-1.6.0-openjdk-devel (or java-1.7.0-openjdk-devel)
