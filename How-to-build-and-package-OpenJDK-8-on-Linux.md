@@ -54,7 +54,7 @@ For example, you want to build OpenJDKs in openjdkathome directory under your ho
 Building is activated by **XBUILD** env var set to true
 
     cd ~/openjdkathome
-    XBUILD=true ./obuildfactory/openjdk8/linux/standalone-job.sh
+    XUSE_NEW_BUILD_SYSTEM=true XBUILD=true ./obuildfactory/openjdk8/linux/standalone-job.sh
 
 After some minutes you should see this logs :
     
@@ -94,4 +94,4 @@ But experience in OpenJDK show that weird things happens sometimes and it's bett
 To activate clean mode, use **XCLEAN** env var ie :
 
     cd ~/openjdkathome
-    XCLEAN=true XBUILD=true ./obuildfactory/openjdk8/linux/standalone-job.sh
+    XCLEAN=true XUSE_NEW_BUILD_SYSTEM=true XBUILD=true ./obuildfactory/openjdk8/linux/standalone-job.sh
