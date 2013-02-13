@@ -26,6 +26,8 @@ You should have EPEL installed :
     or
     sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-5-4.noarch.rpm
     
+Needed packages :
+
     sudo yum install git-core mercurial zip bzip2 unzip tar 
     sudo yum install autoconf ccache make gcc gcc-c++ libstdc++-devel 
     sudo yum install alsa-lib-devel cups-devel libX11-devel libXext-devel libXt-devel libXrender-devel libXtst-devel libXi-devel libjpeg-devel giflib-devel freetype-devel
