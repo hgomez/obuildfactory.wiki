@@ -20,11 +20,9 @@ Ensure **JAVA_HOME** env var point to a valid JDK location, example for openSUSE
 
 ## CentOS 5/6
 
-You should have EPEL installed :
+On CentOS 5, You should have EPEL installed :
 
     sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/5/x86_64/epel-release-5-4.noarch.rpm
-    or
-    sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-5-4.noarch.rpm
     
 Needed packages :
 
