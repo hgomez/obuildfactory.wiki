@@ -65,32 +65,36 @@ Building is activated by **XBUILD** env var set to true
 
 After some minutes you should see this logs :
     
-    #-- Build times ----------
-    Target all_product_build
-    Start 2012-12-19 21:33:27
-    End   2012-12-19 21:46:09
-    00:04:46 corba
-    00:29:46 hotspot
-    00:00:41 jaxp
-    00:00:53 jaxws
-    00:35:09 jdk
-    00:01:27 langtools
-    01:12:42 TOTAL
+    Creating images/lib/ct.sym
+    ## Finished images (build time 00:00:32)
+
+    ----- Build times -------
+    Start 2013-02-22 09:50:28
+    End   2013-02-22 10:11:24
+    00:00:37 corba
+    00:00:23 demos
+    00:12:45 hotspot
+    00:00:32 images
+    00:00:33 jaxp
+    00:00:37 jaxws
+    00:04:37 jdk
+    00:00:52 langtools
+    00:20:56 TOTAL
     -------------------------
-    make[1]: Leaving directory `/root/openjdkathome/sources/openjdk8'
-    openjdk version "1.8.0-jdk8-b66"
-    OpenJDK Runtime Environment (build 1.8.0-jdk8-b66-20121130)
-    OpenJDK 64-Bit Server VM (build 25.0-b10, mixed mode)
-    openjdk version "1.8.0-jdk8-b66"
-    OpenJDK Runtime Environment (build 1.8.0-jdk8-b66-20121130)
-    OpenJDK 64-Bit Server VM (build 25.0-b10, mixed mode)
+    Finished building OpenJDK for target 'images'
+    openjdk version "1.8.0-jdk8-b77"
+    OpenJDK Runtime Environment (build 1.8.0-jdk8-b77-20130222)
+    OpenJDK 64-Bit Server VM (build 25.0-b19, mixed mode)
+    openjdk version "1.8.0-jdk8-b77"
+    OpenJDK Runtime Environment (build 1.8.0-jdk8-b77-20130222)
+    OpenJDK 64-Bit Server VM (build 25.0-b19, mixed mode)
 
-You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk8**
+You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk8-lambda**
 
-    ls -l OBF_DROP_DIR/openjdk8
-    total 267180
-    -rw-r--r-- 1 henri henri 120085110 dec.  19 18:25 j2re-image-x86_64-b68-20121219.tar.bz2
-    -rw-r--r-- 1 henri henri 153501403 dec.  19 18:24 j2sdk-image-x86_64-b68-20121219.tar.bz2
+    ls -l OBF_DROP_DIR/openjdk8-lambda
+    total 271140
+    -rw-r--r-- 1 henri henri 121777103 févr 22 10:13 j2re-image-x86_64.tar.bz2
+    -rw-r--r-- 1 henri henri 155867567 févr 22 10:12 j2sdk-image-x86_64.tar.bz2
 
 # Clean vs Incremental build 
 
