@@ -10,6 +10,10 @@ Ensure **JAVA_HOME** env var point to a valid Java 7 location, example for openS
     export JAVA_HOME=/opt/obuildfactory/openjdk7
     export PATH=$JAVA_HOME/bin:$PATH
 
+You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mint 14 : 
+
+export OBF_JAVA7_HOME=/usr/lib/jvm/java-7-openjdk-amd64
+
 ## Ubuntu 12.x / Mint 14
 
     sudo apt-get install git mercurial zip bzip2 unzip tar
@@ -17,6 +21,7 @@ Ensure **JAVA_HOME** env var point to a valid Java 7 location, example for openS
     sudo apt-get install libX11-dev libxext-dev libxrender-dev libxtst-dev  
     sudo apt-get install libasound2-dev libcups2-dev libfreetype6-dev
     sudo apt-get install build-essential ruby-dev
+    sudo apt-get install openjdk-7-jdk
     sudo gem install fpm
 
 ## openSUSE / SLES
