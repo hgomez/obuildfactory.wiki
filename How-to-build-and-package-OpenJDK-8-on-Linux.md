@@ -121,3 +121,24 @@ To activate FPM and so DEB or RPM, also use **XUSE_FPM**  :
 
     cd ~/openjdkathome
     XUSE_FPM=true XPACKAGE=true XCLEAN=true XUSE_NEW_BUILD_SYSTEM=true XBUILD=true ./obuildfactory/openjdk8/linux/standalone-job.sh
+
+Sample on Mint 14 (Debian) :
+
+    j2sdk-image/jre/lib/cmm/GRAY.pf
+    j2sdk-image/jre/lib/applet/
+    j2sdk-image/jre/LICENSE
+    j2sdk-image/jre/THIRD_PARTY_README
+    Setting from flags: category=language {:level=>:info}
+    Setting from flags: description=OpenJDK 8 native package {:level=>:info}
+    Setting from flags: epoch= {:level=>:info}
+    Setting from flags: iteration= {:level=>:info}
+    Setting from flags: maintainer=Henri Gomez <henri.gomez@gmail.com> {:level=>:info}
+    Setting from flags: name=openjdk8 {:level=>:info}
+    Setting from flags: url=https://github.com/hgomez/obuildfactory/ {:level=>:info}
+    Setting from flags: version=1.8.0-b77 {:level=>:info}
+    Converting dir to deb {:level=>:info}
+    No deb_installed_size set, calculating now. {:level=>:info}
+    Reading template {:path=>"/var/lib/gems/1.9.1/gems/fpm-0.4.29/lib/fpm/../../templates/deb.erb", :level=>:info}
+    Creating {:path=>"/tmp/package-deb-build20130222-11224-1749g70/control.tar.gz", :from=>"/tmp/package-deb-build20130222-11224-1749g70/control", :level=>:info}
+    Created deb package {:path=>"openjdk8_1.8.0-b77_amd64.deb"}
+    ~/openjdkathome/obuildfactory/openjdk8/linux/rpm ~/openjdkathome
