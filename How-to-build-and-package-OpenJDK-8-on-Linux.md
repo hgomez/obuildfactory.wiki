@@ -141,4 +141,11 @@ Sample on Mint 14 (Debian) :
     Reading template {:path=>"/var/lib/gems/1.9.1/gems/fpm-0.4.29/lib/fpm/../../templates/deb.erb", :level=>:info}
     Creating {:path=>"/tmp/package-deb-build20130222-11224-1749g70/control.tar.gz", :from=>"/tmp/package-deb-build20130222-11224-1749g70/control", :level=>:info}
     Created deb package {:path=>"openjdk8_1.8.0-b77_amd64.deb"}
-    ~/openjdkathome/obuildfactory/openjdk8/linux/rpm ~/openjdkathome
+    ~/openjdkathome/obuildfactory/openjdk8/linux/rpm ~/openjdka
+
+You'll then find DEB (RPM) under OBF_DROP_DIR/openjdk8 :
+ 
+    total 428048
+    -rw-r--r-- 1 henri henri 121321517 Feb 22 09:35 j2re-image-x86_64-b77-20130222.tar.bz2
+    -rw-r--r-- 1 henri henri 155135061 Feb 22 09:34 j2sdk-image-x86_64-b77-20130222.tar.bz2
+    -rw-r--r-- 1 henri henri 161856332 Feb 22 09:36 openjdk8_1.8.0-b77_amd64.deb
