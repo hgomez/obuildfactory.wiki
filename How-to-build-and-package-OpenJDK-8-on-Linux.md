@@ -97,3 +97,17 @@ To activate clean mode, use **XCLEAN** env var ie :
 
     cd ~/openjdkathome
     XCLEAN=true XUSE_NEW_BUILD_SYSTEM=true XBUILD=true ./obuildfactory/openjdk8/linux/standalone-job.sh
+
+# Native Packages
+
+We have 2 ways to build native packages, stock RPM with rpmbuild and DEB/RPM using FPM.
+
+To use stock RPM packaging, use **XPACKAGE** env var ie :
+
+    cd ~/openjdkathome
+    XPACKAGE=true XCLEAN=true XUSE_NEW_BUILD_SYSTEM=true XBUILD=true ./obuildfactory/openjdk8/linux/standalone-job.sh
+
+To activate FPM and so DEB or RPM, also use **XUSE_FPM**  :
+
+    cd ~/openjdkathome
+    XUSE_FPM=true XPACKAGE=true XCLEAN=true XUSE_NEW_BUILD_SYSTEM=true XBUILD=true ./obuildfactory/openjdk8/linux/standalone-job.sh
