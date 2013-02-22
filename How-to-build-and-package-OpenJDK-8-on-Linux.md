@@ -65,25 +65,30 @@ Building is activated by **XBUILD** env var set to true
 
 After some minutes you should see this logs :
     
-    #-- Build times ----------
-    Target all_product_build
-    Start 2012-12-19 21:33:27
-    End   2012-12-19 21:46:09
-    00:04:46 corba
-    00:29:46 hotspot
-    00:00:41 jaxp
-    00:00:53 jaxws
-    00:35:09 jdk
-    00:01:27 langtools
-    01:12:42 TOTAL
+    Creating images/lib/ct.sym
+    ## Finished images (build time 00:00:34)
+
+    ----- Build times -------
+    Start 2013-02-22 09:13:31
+    End   2013-02-22 09:33:04
+    00:00:32 corba
+    00:00:27 demos
+    00:11:33 hotspot
+    00:00:34 images
+    00:00:31 jaxp
+    00:00:37 jaxws
+    00:04:32 jdk
+    00:00:46 langtools
+    00:19:33 TOTAL
     -------------------------
-    make[1]: Leaving directory `/root/openjdkathome/sources/openjdk8'
-    openjdk version "1.8.0-jdk8-b66"
-    OpenJDK Runtime Environment (build 1.8.0-jdk8-b66-20121130)
-    OpenJDK 64-Bit Server VM (build 25.0-b10, mixed mode)
-    openjdk version "1.8.0-jdk8-b66"
-    OpenJDK Runtime Environment (build 1.8.0-jdk8-b66-20121130)
-    OpenJDK 64-Bit Server VM (build 25.0-b10, mixed mode)
+    Finished building OpenJDK for target 'images'
+    openjdk version "1.8.0-jdk8-b77"
+    OpenJDK Runtime Environment (build 1.8.0-jdk8-b77-20130222)
+    OpenJDK 64-Bit Server VM (build 25.0-b19, mixed mode)
+    openjdk version "1.8.0-jdk8-b77"
+    OpenJDK Runtime Environment (build 1.8.0-jdk8-b77-20130222)
+    OpenJDK 64-Bit Server VM (build 25.0-b19, mixed mode)
+    ~/openjdkathome/sources/openjdk8/build/linux-x86_64-normal-server-release/images ~/openjdkathome
 
 You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk8**
 
