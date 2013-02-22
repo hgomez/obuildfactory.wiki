@@ -12,7 +12,7 @@ Ensure **JAVA_HOME** env var point to a valid Java 7 location, example for openS
 
 You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mint 14 : 
 
-export OBF_JAVA7_HOME=/usr/lib/jvm/java-7-openjdk-amd64
+    export OBF_JAVA7_HOME=/usr/lib/jvm/java-7-openjdk-amd64
 
 ## Ubuntu 12.x / Mint 14
 
