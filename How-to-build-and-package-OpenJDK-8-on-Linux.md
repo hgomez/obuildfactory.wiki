@@ -16,6 +16,8 @@ Ensure **JAVA_HOME** env var point to a valid Java 7 location, example for openS
     sudo apt-get install ccache make gcc g++ ca-certificates ca-certificates-java
     sudo apt-get install libX11-dev libxext-dev libxrender-dev libxtst-dev  
     sudo apt-get install libasound2-dev libcups2-dev libfreetype6-dev
+    sudo apt-get install build-essential ruby-dev
+    sudo gem install fpm
 
 ## openSUSE / SLES
 
