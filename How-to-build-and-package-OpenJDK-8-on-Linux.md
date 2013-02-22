@@ -143,7 +143,7 @@ Sample on Mint 14 (Debian) :
     Created deb package {:path=>"openjdk8_1.8.0-b77_amd64.deb"}
     ~/openjdkathome/obuildfactory/openjdk8/linux/rpm ~/openjdka
 
-You'll then find DEB (RPM) under OBF_DROP_DIR/openjdk8 :
+You'll then find DEB or RPM files under OBF_DROP_DIR/openjdk8 next to tarballs :
  
     total 428048
     -rw-r--r-- 1 henri henri 121321517 Feb 22 09:35 j2re-image-x86_64-b77-20130222.tar.bz2
