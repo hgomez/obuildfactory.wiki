@@ -105,7 +105,7 @@ To activate clean mode, use **XCLEAN** env var ie :
 
 # Native Packages
 
-We have 2 ways to build native packages, stock RPM with rpmbuild and DEB/RPM using [https://github.com/jordansissel/fpm](FPM).
+We have 2 ways to build native packages, stock RPM with rpmbuild and DEB/RPM using [FPM](https://github.com/jordansissel/fpm)
 
 To use stock RPM packaging, use **XPACKAGE** env var ie :
 
