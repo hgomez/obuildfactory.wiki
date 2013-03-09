@@ -44,7 +44,7 @@ For example, you want to build OpenJDKs in openjdkathome directory under your ho
 Building is activated by **XBUILD** env var set to true
 
     cd ~/openjdkathome
-    XBUILD=true ./obuildfactory/openjdk8/macosx/standalone-job.sh
+    XUSE_NEW_BUILD_SYSTEM=true XBUILD=true ./obuildfactory/openjdk8/macosx/standalone-job.sh
 
 After some minutes you should see this logs :
     
