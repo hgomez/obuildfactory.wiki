@@ -12,12 +12,6 @@ xcode should be activated via xcode-select
 
 You could find them on [Brew](http://mxcl.github.com/homebrew/) or [MacPorts](http://www.macports.org) sites.
 
-### Ruby
-
-Ruby 1.9 have issues in build so you should be sure Ruby 1.8 is used. If you're using rbenv, you could use :
-
-    rbenv local system
-
 ### X11
 
 X11 is required for building so it should installed on Lion.
@@ -36,9 +30,17 @@ For example, you want to build OpenJDKs in openjdkathome directory under your ho
     cd ~/openjdkathome
     git clone https://github.com/hgomez/obuildfactory.git
 
+# Resetting the path
+
+The build system is designed to work with the tools available on OS X.
+Particularly if you have other sources for common build tools, like e.g. Fink,
+it is suggested that you change your path to *not* use those versions.
+
+    export PATH="/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
+
 # Building OpenJDK
 
-Building is activated by **XBUILD** env var set to true
+Building is activated by **XBUILD** env var set to true.
 
     cd ~/openjdkathome
     XBUILD=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
