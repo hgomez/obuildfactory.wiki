@@ -38,7 +38,7 @@ Needed packages :
 
     sudo yum install git-core mercurial zip bzip2 unzip tar 
     sudo yum install autoconf ccache make gcc gcc-c++ libstdc++-devel 
-    sudo yum install alsa-lib-devel cups-devel libX11-devel libXext-devel libXt-devel libXrender-devel libXtst-devel libXi-devel libjpeg-devel giflib-devel freetype-devel
+    sudo yum install alsa-lib-devel cups-devel fontconfig-devel libX11-devel libXext-devel libXt-devel libXrender-devel libXtst-devel libXi-devel libjpeg-devel giflib-devel freetype-devel
     sudo yum install curl rpm-build gpg
     sudo yum install java-1.6.0-openjdk-devel (or java-1.7.0-openjdk-devel)
 
