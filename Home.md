@@ -10,15 +10,9 @@ It's easy to build OpenJDKs at home on Linux and OSX, here are some tutorials.
 
 [[How to build and package OpenJDK 9 on Linux]]
 
-[[How to build and package OpenJDK 8 with Lambda on Linux|How-to-build-and-package-OpenJDK-8-with-lambda-on-Linux]]
-
 [[How to build and package OpenJDK 7 on OSX|Building-and-Packaging-OpenJDK7-for-OSX]]
 
 [[How to build and package OpenJDK 8 on OSX|Building-and-Packaging-OpenJDK8-for-OSX]]
-
-[[How to build and package OpenJDK 8 with Lambda on OSX|Building-and-Packaging-OpenJDK8-with-lambda-for-OSX]]
-
-[[How to build and package OpenJDK 8 with Jigsaw on OSX|Building-and-Packaging-OpenJDK8-with-jigsaw-for-OSX]]
 
 ## Problems while building OpenJDKs
 
