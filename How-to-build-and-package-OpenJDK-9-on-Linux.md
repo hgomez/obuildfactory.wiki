@@ -14,7 +14,7 @@ You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mi
 
     export OBF_JAVA7_HOME=/usr/lib/jvm/java-7-openjdk-amd64
 
-## Ubuntu 12.x / Mint 14
+## Ubuntu 12.x-13.x / Mint 14-16
 
     sudo apt-get install git mercurial zip bzip2 unzip tar curl
     sudo apt-get install ccache make gcc g++ ca-certificates ca-certificates-java
