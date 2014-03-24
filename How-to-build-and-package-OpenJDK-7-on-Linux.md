@@ -10,7 +10,7 @@ Ensure **JAVA_HOME** env var point to a valid JDK location, example for openSUSE
     echo $JAVA_HOME
     /usr/lib64/jvm/java
 
-## Ubuntu 12.x / Mint 14
+## Ubuntu 12.x-13.x / Mint 14-16
 
     sudo apt-get install git mercurial zip bzip2 unzip tar gawk
     sudo apt-get install ccache make gcc g++ ca-certificates ca-certificates-java
