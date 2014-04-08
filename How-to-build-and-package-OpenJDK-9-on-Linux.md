@@ -34,7 +34,7 @@ You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mi
 
 ## CentOS 5/6
 
-    sudo yum install git-core mercurial zip bzip2 unzip tar 
+    sudo yum install git-core mercurial zip bzip2 unzip tar which
     sudo yum install ccache make gcc gcc-c++ libstdc++-devel 
     sudo yum install alsa-lib-devel cups-devel libX11-devel libXext-devel libXt-devel libXrender-devel libXtst-devel libXi-devel libjpeg-devel giflib-devel freetype-devel
     sudo yum install curl rpm-build gpg
