@@ -8,7 +8,7 @@ It's easy to build OpenJDKs at home on Linux and OSX, here are some tutorials.
 
 [[How to build and package OpenJDK 8 on Linux]]
 
-[[How to build and package OpenJDK 8 with Lambda on Linux]]
+[[How to build and package OpenJDK 8 with OpenJFX on Linux]]
 
 [[How to build and package OpenJDK 9 on Linux]]
 
