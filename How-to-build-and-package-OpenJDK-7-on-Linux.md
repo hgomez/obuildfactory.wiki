@@ -42,7 +42,7 @@ Needed packages :
     sudo yum install curl rpm-build gpg
     sudo yum install java-1.6.0-openjdk-devel (or java-1.7.0-openjdk-devel)
 
-## Fedora 17/18
+## Fedora 17/18/19/20
 
     sudo yum install git-core mercurial zip bzip2 unzip tar 
     sudo yum install autoconf ccache make gcc gcc-c++ 
