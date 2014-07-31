@@ -31,7 +31,7 @@ You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mi
 To build openjfx you will need gradle version 1.8. For example by running this:
 
     cd ~
-    wget http://services.gradle.org/distributions/gradle-2.9-bin.zip
+    wget http://services.gradle.org/distributions/gradle-2.0-bin.zip
     unzip gradle-2.0-bin.zip
 
 # Prepare environment
