@@ -14,7 +14,7 @@ You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mi
 
     export OBF_JAVA7_HOME=/usr/lib/jvm/java-7-openjdk-amd64
 
-## Ubuntu 12.x-13.x / Mint 14-16
+## Ubuntu 12.x-14.x / Mint 14-17
 
     sudo apt-get install git mercurial zip bzip2 unzip tar curl \
                          ccache make gcc g++ ca-certificates ca-certificates-java \
@@ -31,8 +31,8 @@ You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mi
 To build openjfx you will need gradle version 1.8. For example by running this:
 
     cd ~
-    wget http://services.gradle.org/distributions/gradle-1.8-bin.zip
-    unzip gradle-1.8-bin.zip
+    wget http://services.gradle.org/distributions/gradle-2.9-bin.zip
+    unzip gradle-2.0-bin.zip
 
 # Prepare environment
 
@@ -47,7 +47,7 @@ For example, you want to build OpenJDKs in openjdkathome directory under your ho
 Building is activated by **XBUILD** env var set to true. In the following sample the build is customized. It builds the known good tag-combinations (**XUSE_TAG** refers to an openjdk tag, **XUSE_JFX_TAG** refers to an openjfx tag). The **XGRADLE** variable allows to override the grade location and points in this case to the location resulting from the download demonstrated above. 
 
     cd ~/openjdkathome
-    XUSE_NEW_BUILD_SYSTEM=true XBUILD=true XUSE_TAG=jdk8-b132 XUSE_JFX_TAG=8.0-b132 XGRADLE=~/gradle-1.8/bin/gradle ./obuildfactory/openjdk8-javafx/linux/standalone-job.sh
+    XUSE_NEW_BUILD_SYSTEM=true XBUILD=true XUSE_TAG=jdk8-b132 XUSE_JFX_TAG=8.0-b132 XGRADLE=~/gradle-2.0/bin/gradle ./obuildfactory/openjdk8-javafx/linux/standalone-job.sh
 
 After some minutes you should see this logs :
     
