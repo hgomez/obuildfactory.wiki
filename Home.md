@@ -16,6 +16,8 @@ It's easy to build OpenJDKs at home on Linux and OSX, here are some tutorials.
 
 [[How to build and package OpenJDK 8 on OSX|Building-and-Packaging-OpenJDK8-for-OSX]]
 
+[[How to build and package OpenJDK 9 on OSX|Building-and-Packaging-OpenJDK9-for-OSX]]
+
 ## Problems while building OpenJDKs
 
 Some build errors are discussed in these documents:
@@ -34,13 +36,9 @@ These issues should be reported to one of the [OpenJDK projects mailing lists](h
 
 * [jdk8-dev](http://mail.openjdk.java.net/mailman/listinfo/jdk8-dev)
 
-### OpenJDK 8 with Lambda
+### OpenJDK 9
 
-* [lambda-dev](http://mail.openjdk.java.net/mailman/listinfo/lambda-dev)
-
-### OpenJDK 8 with Jigsaw
-
-* [jigsaw-dev](http://mail.openjdk.java.net/mailman/listinfo/jigsaw-dev)
+* [jdk9-dev](http://mail.openjdk.java.net/mailman/listinfo/jdk9-dev)
 
 ### OSX related issues
 
