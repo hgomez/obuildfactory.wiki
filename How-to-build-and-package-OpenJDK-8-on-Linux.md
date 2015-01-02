@@ -97,6 +97,12 @@ You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk8**
     -rw-r--r-- 1 henri henri 120085110 dec.  19 18:25 j2re-image-x86_64-b68-20121219.tar.bz2
     -rw-r--r-- 1 henri henri 153501403 dec.  19 18:24 j2sdk-image-x86_64-b68-20121219.tar.bz2
 
+# Specifying a version number
+
+By default, the build factory is retrieving the latest version from the OpenJDK mercurial repository. If you want to build a previous update you can use the **XUSE_UPDATE** env var to build a specific JDK update. For instance to build JDK 1.8.0_u25:
+
+    XUSE_NEW_BUILD_SYSTEM=true XBUILD=true XUSE_UPDATE=25 ./obuildfactory/openjdk8/linux/standalone-job.sh
+
 # Clean vs Incremental build 
 
 By default, build are performed in incremental mode, ie only updated code is recompiled, reducing overall build time. 
@@ -149,3 +155,15 @@ You'll then find DEB or RPM files under OBF_DROP_DIR/openjdk8 next to tarballs :
     -rw-r--r-- 1 henri henri 121321517 Feb 22 09:35 j2re-image-x86_64-b77-20130222.tar.bz2
     -rw-r--r-- 1 henri henri 155135061 Feb 22 09:34 j2sdk-image-x86_64-b77-20130222.tar.bz2
     -rw-r--r-- 1 henri henri 161856332 Feb 22 09:36 openjdk8_1.8.0-b77_amd64.deb
+
+# Tar Archives
+
+In order to create a tar archive of the JDK you should use set the **XPACKAGE_MODE** env var to **generic**. For instance:
+
+    XUSE_FPM=true XPACKAGE=true XPACKAGE_MODE=generic XCLEAN=true XUSE_NEW_BUILD_SYSTEM=true XBUILD=true ./obuildfactory/openjdk8/linux/standalone-job.sh
+
+After build you should find your archive under OBF_DROP_DIR/openjdk8:
+
+    -rw-r--r-- 1 jenkins-slave jenkins-slave 160752027 Jan  2 00:12 j2re-image-x86_64-u25-b18-20150101.tar.bz2
+    -rw-r--r-- 1 jenkins-slave jenkins-slave 196268230 Jan  2 00:12 j2sdk-image-x86_64-u25-b18-20150101.tar.bz2
+    -rw-r--r-- 1 jenkins-slave jenkins-slave  35424004 Jan  2 00:14 jdk-1.8.0-openjdk-x86_64-1.8.0_u25-b18.tar.xz
