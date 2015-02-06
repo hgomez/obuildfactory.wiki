@@ -5,14 +5,14 @@ Some pre-requisites are required to build OpenJDK9 on Linux
 Be sure to have git, mercurial, gcc/g++, make and required libs and some mandatory tools installed.
 Java 7 should be installed. 
 
-Ensure **JAVA_HOME** env var point to a valid Java 7 location, example for openSUSE 12.2 :
+Ensure **JAVA_HOME** env var point to a valid Java 8 location, example for openSUSE 13.1 :
 
-    export JAVA_HOME=/opt/obuildfactory/openjdk7
+    export JAVA_HOME=/opt/obuildfactory/openjdk8
     export PATH=$JAVA_HOME/bin:$PATH
 
-You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mint 14 : 
+You could also define Java 8 to be use with **OBF_JAVA8_HOME** env var, ie on Mint 17 : 
 
-    export OBF_JAVA7_HOME=/usr/lib/jvm/java-7-openjdk-amd64
+    export OBF_JAVA8_HOME=/usr/lib/jvm/java-8-openjdk-amd64
 
 ## Ubuntu 12.x-13.x / Mint 14-16
 
@@ -21,7 +21,7 @@ You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mi
     sudo apt-get install libX11-dev libxext-dev libxrender-dev libxtst-dev  
     sudo apt-get install libasound2-dev libcups2-dev libfreetype6-dev
     sudo apt-get install build-essential ruby-dev pkg-config
-    sudo apt-get install openjdk-7-jdk
+    sudo apt-get install openjdk-8-jdk
     sudo gem install fpm
 
 ## openSUSE / SLES
@@ -30,7 +30,7 @@ You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mi
     sudo zypper install ccache make gcc gcc-c++ ca-certificates-cacert ca-certificates-mozilla
     sudo zypper install libstdc++-devel alsa-devel cups-devel xorg-x11-devel libjpeg62-devel giflib-devel 
     sudo zypper install curl rpm-build gpg
-    sudo zypper install java-1_7_0-openjdk-devel
+    sudo zypper install java-1_8_0-openjdk-devel
 
 ## CentOS 5/6
 
@@ -38,15 +38,15 @@ You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mi
     sudo yum install ccache make gcc gcc-c++ libstdc++-devel 
     sudo yum install alsa-lib-devel cups-devel libX11-devel libXext-devel libXt-devel libXrender-devel libXtst-devel libXi-devel libjpeg-devel giflib-devel freetype-devel
     sudo yum install curl rpm-build gpg
-    sudo yum install java-1.7.0-openjdk-devel
+    sudo yum install java-1.8.0-openjdk-devel
 
-## Fedora 16/17
+## Fedora 16/20
 
     sudo yum install git-core mercurial zip bzip2 unzip tar 
     sudo yum install ccache make gcc gcc-c++ 
     sudo yum install libstdc++-devel libstdc++-static alsa-lib-devel cups-devel libX11-devel libXext-devel libXt-devel libXrender-devel libXtst-devel libXi-devel libjpeg-devel giflib-devel freetype-devel 
     sudo yum install curl rpm-build gpg rpmbuild rpm-sign
-    sudo yum install java-1.7.0-openjdk-devel
+    sudo yum install java-1.8.0-openjdk-devel
 
 # Prepare environment
 
