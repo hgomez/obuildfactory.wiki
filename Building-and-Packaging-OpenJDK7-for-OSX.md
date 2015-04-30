@@ -8,6 +8,10 @@ xcode should be activated via xcode-select
 
     sudo xcode-select -switch /Applications/Xcode.app/Contents/Developer
 
+obuildfactory expects to find a compiler named `llvm-gcc`, but later versions of XCode use the LLVM compiler by default, and removed that separate binary, so run:
+
+    sudo ln -s gcc /Applications/Xcode.app/Contents/Developer/usr/bin/llvm-gcc
+
 ### git, mercurial (hg), and Apache Ant (ant)
 
 You could find them on [Brew](http://mxcl.github.com/homebrew/) or [MacPorts](http://www.macports.org) sites.
