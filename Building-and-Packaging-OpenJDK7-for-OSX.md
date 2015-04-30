@@ -8,7 +8,7 @@ xcode should be activated via xcode-select
 
     sudo xcode-select -switch /Applications/Xcode.app/Contents/Developer
 
-### git and mercurial (hg)
+### git, mercurial (hg), and Apache Ant (ant)
 
 You could find them on [Brew](http://mxcl.github.com/homebrew/) or [MacPorts](http://www.macports.org) sites.
 
