@@ -28,11 +28,11 @@ You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mi
                          ksh libxtst-dev libudev-dev libcups2-dev
     sudo gem install fpm 
 
-To build openjfx you will need gradle version 1.8. For example by running this:
+To build openjfx you will need gradle version 1.8. Newer versions like 2.0 will fail, [see here for a failure example](https://bitbucket.org/javafxports/javafxmobile-plugin/issues/37/build-failure). Install gradle for example by running this:
 
     cd ~
-    wget http://services.gradle.org/distributions/gradle-2.0-bin.zip
-    unzip gradle-2.0-bin.zip
+    wget http://services.gradle.org/distributions/gradle-1.8-bin.zip
+    unzip gradle-1.8-bin.zip
 
 # Prepare environment
 
