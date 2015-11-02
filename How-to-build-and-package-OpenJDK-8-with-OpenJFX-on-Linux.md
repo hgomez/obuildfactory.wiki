@@ -25,7 +25,7 @@ You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mi
                          libpng-dev libx11-dev libxml2-dev libxslt1-dev libxt-dev \
                          libxxf86vm-dev pkg-config qt4-qmake x11proto-core-dev \
                          x11proto-xf86vidmode-dev libavcodec-dev mercurial libgtk2.0-dev \
-                         ksh libxtst-dev libudev-dev libcups2-dev
+                         ksh libxtst-dev libudev-dev libcups2-dev libavformat-dev
     sudo gem install fpm 
 
 To build openjfx you will need gradle version 1.8. Newer versions like 2.0 will fail, [see here for a failure example](https://bitbucket.org/javafxports/javafxmobile-plugin/issues/37/build-failure). Install gradle for example by running this:
