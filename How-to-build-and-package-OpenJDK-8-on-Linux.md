@@ -22,6 +22,7 @@ You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mi
     sudo apt-get install libasound2-dev libcups2-dev libfreetype6-dev
     sudo apt-get install build-essential ruby ruby-dev
     sudo apt-get install openjdk-7-jdk
+    sudo apt-get install pkg-config
     sudo gem install fpm
 
 ## Ubuntu 12.x-13.x / Mint 14-16
