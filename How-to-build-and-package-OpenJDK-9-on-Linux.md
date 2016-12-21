@@ -87,38 +87,24 @@ Building is activated by **XBUILD** env var set to true
 
 After some minutes you should see this logs :
     
-    Creating images/lib/ct.sym
-    ## Finished images (build time 00:01:01)
-
-      ----- Build times -------
-      Start 2014-03-24 11:48:53
-      End   2014-03-24 12:04:00
-      00:00:28 corba
-      00:00:28 demos
-      00:07:31 hotspot
-      00:01:01 images
-      00:00:18 jaxp
-      00:00:27 jaxws
-      00:04:05 jdk
-      00:00:32 langtools
-      00:00:17 nashorn
-      00:15:07 TOTAL
-      -------------------------
-      Finished building OpenJDK for target 'images'
-      openjdk version "1.9.0-jdk9-b05"
-      OpenJDK Runtime Environment (build 1.9.0-jdk9-b05-20140324)
-      OpenJDK 64-Bit Server VM (build 25.0-b62, mixed mode)
-      openjdk version "1.9.0-jdk9-b05"
-      OpenJDK Runtime Environment (build 1.9.0-jdk9-b05-20140324)
-      OpenJDK 64-Bit Server VM (build 25.0-b62, mixed mode)
+    Creating jre jimage
+    Creating jdk jimage
+    Stopping sjavac server
+    Finished building target 'images' in configuration 'linux-x86_64-normal-server-release'
+    openjdk version "9-internal"
+    OpenJDK Runtime Environment (build 9-internal+0-adhoc.henri.openjdk9)
+    OpenJDK 64-Bit Server VM (build 9-internal+0-adhoc.henri.openjdk9, mixed mode)
+    openjdk version "9-internal"
+    OpenJDK Runtime Environment (build 9-internal+0-adhoc.henri.openjdk9)
+    OpenJDK 64-Bit Server VM (build 9-internal+0-adhoc.henri.openjdk9, mixed mode)
     ~/openjdkathome/sources/openjdk9/build/linux-x86_64-normal-server-release/images ~/openjdkathome
 
 You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk9**
 
     ls -l OBF_DROP_DIR/openjdk9
-    total 395320
-    172504 -rw-r--r-- 1 henri henri 176638699 march  24 12:04 j2sdk-image-x86_64-b05-20140324.tar.bz2
-    137748 -rw-r--r-- 1 henri henri 141051002 march  24 12:05 j2re-image-x86_64-b05-20140324.tar.bz2
+    total 511556
+    -rw-r--r-- 1 henri henri 337646490 déc.  21 11:29 jdk-x86_64-b94-20161221.tar.bz2
+    -rw-r--r-- 1 henri henri 186172850 déc.  21 11:30 jre-x86_64-b94-20161221.tar.bz2
 
 # Clean vs Incremental build 
 
