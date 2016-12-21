@@ -14,6 +14,28 @@ You could also define Java 8 to be use with **OBF_JAVA8_HOME** env var, ie on Mi
 
     export OBF_JAVA8_HOME=/usr/lib/jvm/java-8-openjdk-amd64
 
+## Ubuntu 16.04 / Mint 18.x
+
+    sudo apt-get install git mercurial zip bzip2 unzip tar curl
+    sudo apt-get install ccache make gcc g++ ca-certificates ca-certificates-java
+    sudo apt-get install libx11-dev libxext-dev libxrender-dev libxtst-dev libxt-dev
+    sudo apt-get install libasound2-dev libcups2-dev libfreetype6-dev
+    sudo apt-get install build-essential ruby ruby-dev
+    sudo apt-get install openjdk-8-jdk
+    sudo apt-get install pkg-config
+    sudo gem install fpm
+
+## Ubuntu 14.04 / Mint 17.x
+
+    sudo apt-get install git mercurial zip bzip2 unzip tar curl
+    sudo apt-get install ccache make gcc g++ ca-certificates ca-certificates-java
+    sudo apt-get install libX11-dev libxext-dev libxrender-dev libxtst-dev libxt-dev
+    sudo apt-get install libasound2-dev libcups2-dev libfreetype6-dev
+    sudo apt-get install build-essential ruby ruby-dev
+    sudo apt-get install openjdk-8-jdk
+    sudo apt-get install pkg-config
+    sudo gem install fpm
+
 ## Ubuntu 12.x-13.x / Mint 14-16
 
     sudo apt-get install git mercurial zip bzip2 unzip tar curl
