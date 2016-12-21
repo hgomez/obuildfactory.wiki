@@ -10,9 +10,14 @@ Ensure **JAVA_HOME** env var point to a valid Java 7 location, example for openS
     export JAVA_HOME=/opt/obuildfactory/openjdk7
     export PATH=$JAVA_HOME/bin:$PATH
 
-You could also define Java 7 to be use with **OBF_JAVA7_HOME** env var, ie on Mint 14 : 
+You could also define Java 7+ to be use with **OBF_JAVA7_HOME** env var, ie on Mint 14 : 
 
     export OBF_JAVA7_HOME=/usr/lib/jvm/java-7-openjdk-amd64
+
+As there is no more Java 7 on Ubuntu 16.04/Mint 18.x, so you should use openjdk 8, ie : 
+
+    export OBF_JAVA7_HOME=/usr/lib/jvm/java-8-openjdk-amd64
+
 
 ## Ubuntu 16.04 / Mint 18.x
 
