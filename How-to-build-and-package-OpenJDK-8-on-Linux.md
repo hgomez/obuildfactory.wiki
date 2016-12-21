@@ -93,36 +93,37 @@ Building is activated by **XBUILD** env var set to true
 After some minutes you should see this logs :
     
     Creating images/lib/ct.sym
-    ## Finished images (build time 00:00:34)
+    ## Finished images (build time 00:00:13)
 
     ----- Build times -------
-    Start 2013-02-22 09:13:31
-    End   2013-02-22 09:33:04
-    00:00:32 corba
-    00:00:27 demos
-    00:11:33 hotspot
-    00:00:34 images
-    00:00:31 jaxp
-    00:00:37 jaxws
-    00:04:32 jdk
-    00:00:46 langtools
-    00:19:33 TOTAL
+    Start 2016-12-21 11:02:53
+    End   2016-12-21 11:09:50
+    00:00:18 corba
+    00:00:16 demos
+    00:03:04 hotspot
+    00:00:13 images
+    00:00:12 jaxp
+    00:00:17 jaxws
+    00:02:02 jdk
+    00:00:26 langtools
+    00:00:09 nashorn
+    00:06:57 TOTAL
     -------------------------
     Finished building OpenJDK for target 'images'
-    openjdk version "1.8.0-jdk8-b77"
-    OpenJDK Runtime Environment (build 1.8.0-jdk8-b77-20130222)
-    OpenJDK 64-Bit Server VM (build 25.0-b19, mixed mode)
-    openjdk version "1.8.0-jdk8-b77"
-    OpenJDK Runtime Environment (build 1.8.0-jdk8-b77-20130222)
-    OpenJDK 64-Bit Server VM (build 25.0-b19, mixed mode)
+    openjdk version "1.8.0-jdk8u152-b00"
+    OpenJDK Runtime Environment (build 1.8.0-jdk8u152-b00-20161221)
+    OpenJDK 64-Bit Server VM (build 25.71-b20161221, mixed mode)
+    openjdk version "1.8.0-jdk8u152-b00"
+    OpenJDK Runtime Environment (build 1.8.0-jdk8u152-b00-20161221)
+    OpenJDK 64-Bit Server VM (build 25.71-b20161221, mixed mode)
     ~/openjdkathome/sources/openjdk8/build/linux-x86_64-normal-server-release/images ~/openjdkathome
 
 You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk8**
 
     ls -l OBF_DROP_DIR/openjdk8
-    total 267180
-    -rw-r--r-- 1 henri henri 120085110 dec.  19 18:25 j2re-image-x86_64-b68-20121219.tar.bz2
-    -rw-r--r-- 1 henri henri 153501403 dec.  19 18:24 j2sdk-image-x86_64-b68-20121219.tar.bz2
+    total 357072
+    -rw-r--r-- 1 henri henri 165007405 déc.  21 11:11 j2re-image-x86_64-u152-b00-20161221.tar.bz2
+    -rw-r--r-- 1 henri henri 200625212 déc.  21 11:10 j2sdk-image-x86_64-u152-b00-20161221.tar.bz2
 
 # Specifying a version number
 
