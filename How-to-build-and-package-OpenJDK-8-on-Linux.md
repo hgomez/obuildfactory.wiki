@@ -156,33 +156,38 @@ To activate FPM and so DEB or RPM, also use **XUSE_FPM**  :
     cd ~/openjdkathome
     XUSE_FPM=true XPACKAGE=true XCLEAN=true XUSE_NEW_BUILD_SYSTEM=true XBUILD=true ./obuildfactory/openjdk8/linux/standalone-job.sh
 
-Sample on Mint 14 (Debian) :
+Sample on Mint 18 (DEB) :
 
-    j2sdk-image/jre/lib/cmm/GRAY.pf
-    j2sdk-image/jre/lib/applet/
-    j2sdk-image/jre/LICENSE
-    j2sdk-image/jre/THIRD_PARTY_README
+    j2sdk-image/include/linux/jawt_md.h
+    Setting workdir {:workdir=>"/tmp", :level=>:info}
     Setting from flags: category=language {:level=>:info}
     Setting from flags: description=OpenJDK 8 native package {:level=>:info}
     Setting from flags: epoch= {:level=>:info}
     Setting from flags: iteration= {:level=>:info}
+    Setting from flags: license=GPL-2.0 {:level=>:info}
     Setting from flags: maintainer=Henri Gomez <henri.gomez@gmail.com> {:level=>:info}
     Setting from flags: name=openjdk8 {:level=>:info}
     Setting from flags: url=https://github.com/hgomez/obuildfactory/ {:level=>:info}
-    Setting from flags: version=1.8.0-b77 {:level=>:info}
+    Setting from flags: version=1.8.0-u152-b00 {:level=>:info}
     Converting dir to deb {:level=>:info}
     No deb_installed_size set, calculating now. {:level=>:info}
-    Reading template {:path=>"/var/lib/gems/1.9.1/gems/fpm-0.4.29/lib/fpm/../../templates/deb.erb", :level=>:info}
-    Creating {:path=>"/tmp/package-deb-build20130222-11224-1749g70/control.tar.gz", :from=>"/tmp/package-deb-build20130222-11224-1749g70/control", :level=>:info}
-    Created deb package {:path=>"openjdk8_1.8.0-b77_amd64.deb"}
-    ~/openjdkathome/obuildfactory/openjdk8/linux/rpm ~/openjdka
+    Reading template {:path=>"/var/lib/gems/2.3.0/gems/fpm-1.7.0/templates/deb.erb", :level=>:info}
+    Debian packaging tools generally labels all files in /etc as config files, as mandated by policy, so fpm defaults to this behavior for deb packages. You can disable this default behavior with --deb-no-default-config-files flag {:level=>:warn}
+    Creating {:path=>"/tmp/package-deb-build-cf3e53cc918d678df4571aa2c9de0ee15217014891b4ea4562ea42a05ebd/control.tar.gz", :from=>"/tmp/package-deb-build-cf3e53cc918d678df4571aa2c9de0ee15217014891b4ea4562ea42a05ebd/control", :level=>:info}
+    Creating boilerplate changelog file {:level=>:info}
+    Reading template {:path=>"/var/lib/gems/2.3.0/gems/fpm-1.7.0/templates/deb/changelog.erb", :level=>:info}
+    Reading template {:path=>"/var/lib/gems/2.3.0/gems/fpm-1.7.0/templates/deb.erb", :level=>:info}
+    Debian packaging tools generally labels all files in /etc as config files, as mandated by policy, so fpm defaults to this behavior for deb packages. You can disable this default behavior with --deb-no-default-config-files flag {:level=>:warn}
+    Creating {:path=>"/tmp/package-deb-build-cf3e53cc918d678df4571aa2c9de0ee15217014891b4ea4562ea42a05ebd/control.tar.gz", :from=>"/tmp/package-deb-build-cf3e53cc918d678df4571aa2c9de0ee15217014891b4ea4562ea42a05ebd/control", :level=>:info}
+    Created package {:path=>"openjdk8_1.8.0-u152-b00_amd64.deb"}
+    ~/openjdkathome/obuildfactory/openjdk8/linux/rpm ~/openjdkathome
 
 You'll then find DEB or RPM files under OBF_DROP_DIR/openjdk8 next to tarballs :
- 
-    total 428048
-    -rw-r--r-- 1 henri henri 121321517 Feb 22 09:35 j2re-image-x86_64-b77-20130222.tar.bz2
-    -rw-r--r-- 1 henri henri 155135061 Feb 22 09:34 j2sdk-image-x86_64-b77-20130222.tar.bz2
-    -rw-r--r-- 1 henri henri 161856332 Feb 22 09:36 openjdk8_1.8.0-b77_amd64.deb
+
+     total 559436
+    -rw-r--r-- 1 henri henri 165006079 déc.  21 11:23 j2re-image-x86_64-u152-b00-20161221.tar.bz2
+    -rw-r--r-- 1 henri henri 200628637 déc.  21 11:22 j2sdk-image-x86_64-u152-b00-20161221.tar.bz2
+    -rw-r--r-- 1 henri henri 207209186 déc.  21 11:23 openjdk8_1.8.0-u152-b00_amd64.deb
 
 # Tar Archives
 
