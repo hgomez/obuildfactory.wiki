@@ -131,7 +131,7 @@ To activate FPM and so DEB or RPM, also use **XUSE_FPM**  :
     cd ~/openjdkathome
     XUSE_FPM=true XPACKAGE=true XCLEAN=true XUSE_NEW_BUILD_SYSTEM=true XBUILD=true ./obuildfactory/openjdk9/linux/standalone-job.sh
 
-Sample on Mint 14 (Debian) :
+Sample on Mint 18 (DEB) :
 
     j2sdk-image/jre/lib/cmm/GRAY.pf
     j2sdk-image/jre/lib/applet/
@@ -154,12 +154,8 @@ Sample on Mint 14 (Debian) :
 
 You'll then find DEB or RPM files under OBF_DROP_DIR/openjdk9 next to tarballs :
  
-    total 428048
-    172504 -rw-r--r-- 1 henri henri 176638699 march  24 12:04 j2sdk-image-x86_64-b05-20140324.tar.bz2
-    137748 -rw-r--r-- 1 henri henri 141051002 march  24 12:05 j2re-image-x86_64-b05-20140324.tar.bz2
-     34840 -rw-r--r-- 1 henri henri  35672740 march  24 12:06 jdk-1.9.0-openjdk-x86_64-1.9.0.b05-1.x86_64.rpm
-        16 -rw-r--r-- 1 henri henri     13579 march  24 12:06 jdk-1.9.0-openjdk-x86_64-db-1.9.0.b05-1.x86_64.rpm
-      1940 -rw-r--r-- 1 henri henri   1984402 march  24 12:06 jdk-1.9.0-openjdk-x86_64-demo-1.9.0.b05-1.x86_64.rpm
-       384 -rw-r--r-- 1 henri henri    391627 march  24 12:06 jdk-1.9.0-openjdk-x86_64-sample-1.9.0.b05-1.x86_64.rpm
-     21472 -rw-r--r-- 1 henri henri  21984838 march  24 12:06 jdk-1.9.0-openjdk-x86_64-src-1.9.0.b05-1.x86_64.rpm
-     26416 -rw-r--r-- 1 henri henri  27046400 march  24 12:07 jre-1.9.0-openjdk-x86_64-1.9.0.b05-1.x86_64.rpm
+    ls -l OBF_DROP_DIR/openjdk9/
+    total 851528
+    -rw-r--r-- 1 henri henri 337643601 déc.  21 11:54 jdk-x86_64-b94-20161221.tar.bz2
+    -rw-r--r-- 1 henri henri 186172646 déc.  21 11:54 jre-x86_64-b94-20161221.tar.bz2
+    -rw-r--r-- 1 henri henri 348132144 déc.  21 11:55 openjdk9_1.9.0-b94_amd64.deb
