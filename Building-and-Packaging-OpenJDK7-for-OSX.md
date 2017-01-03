@@ -47,7 +47,7 @@ it is suggested that you change your path to *not* use those versions.
 Building is activated by **XBUILD** env var set to true.
 
     cd ~/openjdkathome
-    XBUILD=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
+    COMPILER_WARNINGS_FATAL=false JAVAC_WARNINGS_FATAL=false XBUILD=true ./obuildfactory/openjdk7/macosx/standalone-job.sh
 
 After some minutes you should see this logs :
     
