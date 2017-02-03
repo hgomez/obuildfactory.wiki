@@ -29,9 +29,11 @@ X11 is required for building, so it should be installed on Mountain Lion or late
 **Note**: XQuartz forgot to install X11 "include" directory in the correct location so, fix it with a symlink:
 
 - For OSX El Captain, macOS Sierra and later:
+
     sudo ln -s /usr/X11/include/X11 /usr/local/include/X11
 
 - For OSX El Captain, macOS Sierra and later:
+
     sudo ln -s /usr/X11/include/X11 /usr/include/X11
 
 ### Java Development Kit 8
