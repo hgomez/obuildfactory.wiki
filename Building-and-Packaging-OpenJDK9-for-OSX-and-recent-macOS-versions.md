@@ -1,39 +1,46 @@
-Some pre-requisites are required to build [OpenJDK9](http://hg.openjdk.java.net/jdk9/jdk9) on **OSX**.
+Some pre-requisites are required to build [OpenJDK9](http://hg.openjdk.java.net/jdk9/jdk9) on **OSX** and recent macOS versions such as [Sierra](http://www.apple.com/macos/sierra/).
 
 ### XCode
 
-Install XCode 6.1 on Yosemite or XCode 4.5.x on Mountain Lion with **Command Line Tools** installed 
-
-xcode should be activated via xcode-select
+Install XCode for you operating system version, including **Command Line Tools**. 
+XCode should be activated via xcode-select:
 
     sudo xcode-select -switch /Applications/Xcode.app/Contents/Developer
 
 ### git and mercurial (hg)
 
-You could find them on [Brew](http://mxcl.github.com/homebrew/) or [MacPorts](http://www.macports.org) sites.
+You could find them on [Brew](http://brew.sh) or [MacPorts](http://www.macports.org) sites.
 
 ### Ruby
 
-Ruby 1.9 have issues in build so you should be sure Ruby 1.8 or 2.0 (Yosemite)is used. If you're using rbenv, you could use :
+Ruby 1.9 have issues in build so you should be sure Ruby 1.8 or 2.0 (Yosemite or later) is used. 
+You can check the current Ruby version using:
+
+    ruby --version
+
+If you're using [rbenv](https://github.com/rbenv/rbenv), you can set the operating system's Ruby version as default:
 
     rbenv local system
 
 ### X11
 
-X11 is required for building so it should installed on Lion.
+X11 is required for building, so it should be installed on Mountain Lion or later, since such versions don't provide it anymore. Hopefully [XQuartz](https://www.xquartz.org) could be used.
 
-Mountain Lion didn't provide it anymore but hopefully [XQuartz](http://xquartz.macosforge.org) could be used.
-Note, XQuartz forgot to install X11 include in correct location so fix it with symlink
+**Note**: XQuartz forgot to install X11 "include" directory in the correct location so, fix it with a symlink:
 
+- For OSX El Captain, macOS Sierra and later:
+    sudo ln -s /usr/X11/include/X11 /usr/local/include/X11
+
+- For OSX El Captain, macOS Sierra and later:
     sudo ln -s /usr/X11/include/X11 /usr/include/X11
 
-### Java 8
+### Java Development Kit 8
 
-Java 8 should be installed, you could use Oracle Java8 or OpenJDK8 is reported as not supported for OpenJDK9 build.
+A JDK for Java 8 must be installed. You should use Oracle Java8 since [OpenJDK8 is not recommended for OpenJDK9 build](https://adoptopenjdk.gitbooks.io/adoptopenjdk-getting-started-kit/content/en/binaries/build_openjdk_9.html).
 
 # Prepare environment
 
-For example, you want to build OpenJDKs in openjdkathome directory under your home directory.
+For example, you want to build OpenJDKs in openjdkathome directory under your home directory:
 
     mkdir ~/openjdkathome
     cd ~/openjdkathome
@@ -41,12 +48,12 @@ For example, you want to build OpenJDKs in openjdkathome directory under your ho
 
 # Building OpenJDK
 
-Building is activated by **XBUILD** env var set to true
+Building is activated by **XBUILD** env var set to true:
 
     cd ~/openjdkathome
     XUSE_NEW_BUILD_SYSTEM=true XBUILD=true ./obuildfactory/openjdk9/macosx/standalone-job.sh
 
-After some minutes you should see this logs :
+After some minutes you should see this logs:
     
 	----- Build times -------
 	Start 2014-11-13 22:22:40
@@ -63,7 +70,7 @@ After some minutes you should see this logs :
 	OpenJDK Runtime Environment (build 1.9.0-jdk9-b39-20141113)
 	OpenJDK 64-Bit Server VM (build 1.9.0-jdk9-b39-20141113, mixed mode)
 
-You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk9**
+You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk9**:
 
     ls -l OBF_DROP_DIR/openjdk9
     total 1197096
@@ -74,7 +81,7 @@ You'll find JDK/JRE tarballs under **OBF_DROP_DIR/openjdk9**
 
 ## Images tarballs
 
-Images tarballs could be used like any others Unix Java, ie :
+Images tarballs could be used like any others Unix Java, ie:
 
     mbp-rico:openjdkathome henri$ tar xvfj OBF_DROP_DIR/openjdk9/j2sdk-image-x86_64-b39-20141113.tar.bz2
     x j2sdk-image/
@@ -100,7 +107,7 @@ Images tarballs could be used like any others Unix Java, ie :
 
 ## Bundle tarballs
 
-Bundle tarballs are designed for OSX integration and should be installed under **/Library/Java/JavaVirtualMachines**
+Bundle tarballs are designed for OSX integration and should be installed under **/Library/Java/JavaVirtualMachines**:
 
     mbp-rico:openjdkathome henri$ tar xvfj OBF_DROP_DIR/openjdk8/j2sdk-bundle-x86_64-b62-20121028.tar.bz2
     x jdk1.9.0.jdk/
@@ -118,7 +125,7 @@ Bundle tarballs are designed for OSX integration and should be installed under *
     x jdk1.9.0.jdk/Contents/Home/bin/wsimport
     x jdk1.9.0.jdk/Contents/Home/bin/xjc
 
-Set **JAVA_HOME** to test it :
+Set **JAVA_HOME** to test it:
 
     mbp-rico:openjdkathome henri$ export JAVA_HOME=`pwd`/jdk1.9.0.jdk/Contents/Home
     mbp-rico:openjdkathome henri$ java -version
@@ -128,7 +135,7 @@ Set **JAVA_HOME** to test it :
 
 # Packaging OpenJDK
 
-Packaging is activated by **XPACKAGE** env var set to true
+Packaging is activated by **XPACKAGE** env var set to true:
 
     cd ~/openjdkathome
     XBUILD=true XPACKAGE=true ./obuildfactory/openjdk9/macosx/standalone-job.sh
@@ -136,7 +143,7 @@ Packaging is activated by **XPACKAGE** env var set to true
 DMG files are located under **OBF_DROP_DIR/openjdk9**
 OpenJDK8 will be installed under **/Library/Java/JavaVirtualMachines/1.9.0.jdk**
 
-To test newly installed OpenJDK, set **JAVA_HOME**
+To test newly installed OpenJDK, set **JAVA_HOME**:
 
     export JAVA_HOME=/Library/Java/JavaVirtualMachines/1.9.0.jdk/Contents/Home
     mbp-rico:openjdkathome henri$ java -version
@@ -150,7 +157,7 @@ OpenJDK could be built with debug mode, called **fast-debug**.
 
 In this mode JVM will provide much more informations via flags like **-XX:+UnlockDiagnosticVMOptions -XX:+PrintAssembly**
 
-To active debug mode, set XDEBUG to true ie :
+To active debug mode, set XDEBUG to true ie:
 
     cd ~/openjdkathome
     XDEBUG=true XBUILD=true XPACKAGE=true ./obuildfactory/openjdk9/macosx/standalone-job.sh
@@ -163,7 +170,7 @@ By default, build are performed in incremental mode, ie only updated code is rec
 
 But experience in OpenJDK show that weird things happens sometimes and it's better to start from scratch and perform a clean build.
 
-To activate clean mode, use **XCLEAN** env var ie :
+To activate clean mode, use **XCLEAN** env var ie:
 
     cd ~/openjdkathome
     XCLEAN=true XBUILD=true XPACKAGE=true ./obuildfactory/openjdk9/macosx/standalone-job.sh
