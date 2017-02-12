@@ -39,6 +39,7 @@ As there is no more Java 7 on Ubuntu 16.04/Mint 18.x, so you should use openjdk 
     sudo apt-get install build-essential ruby ruby-dev
     sudo apt-get install openjdk-7-jdk
     sudo apt-get install pkg-config
+    sudo apt-get install ruby-dev
     sudo gem install fpm
 
 ## Ubuntu 12.x-13.x / Mint 14-16
