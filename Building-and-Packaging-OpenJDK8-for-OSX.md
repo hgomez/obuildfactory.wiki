@@ -8,6 +8,10 @@ xcode should be activated via xcode-select
 
     sudo xcode-select -switch /Applications/Xcode.app/Contents/Developer
 
+If you installed Command Line Tools, xcode-select should be 
+
+    sudo xcode-select -switch /Library/Developer/CommandLineTools
+
 ### git and mercurial (hg)
 
 You could find them on [Brew](http://mxcl.github.com/homebrew/) or [MacPorts](http://www.macports.org) sites.
